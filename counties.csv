@@ -893,7 +893,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 46137,SD,Ziebach,untested,71,,,
 55001,WI,Adams,untested,86,,,
 55003,WI,Ashland,untested,135,,,
-55005,WI,Barron,tested,105,,,
+55005,WI,Barron,tested,105,55005_2026.zip,233,0e483496ec78a231b21e7a77d1f76a4c7a4e50b60d8d1ce1f5e1c45349486103
 55007,WI,Bayfield,untested,131,,,
 55009,WI,Brown,tested,85,,,
 55011,WI,Buffalo,tested,87,,,
