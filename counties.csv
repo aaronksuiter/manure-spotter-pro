@@ -895,25 +895,25 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55003,WI,Ashland,untested,135,,,
 55005,WI,Barron,tested,105,55005_2026.zip,233,0e483496ec78a231b21e7a77d1f76a4c7a4e50b60d8d1ce1f5e1c45349486103
 55007,WI,Bayfield,untested,131,,,
-55009,WI,Brown,tested,85,,,
-55011,WI,Buffalo,tested,87,,,
-55013,WI,Burnett,tested,112,,,
-55015,WI,Calumet,tested,82,,,
+55009,WI,Brown,tested,85,55009_2026.zip,184,a22e2ff05b0a89e35246a213cd41d77ab6b7364e84b1bbd5503c2f7a587f9100
+55011,WI,Buffalo,tested,87,55011_2026.zip,230,57403d8b105aedcb7a66749c4906202ecb96ad83f8d9de22c2f61009e6747f2a
+55013,WI,Burnett,tested,112,55013_2026.zip,282,f923a5b72274896c26a028e1c7529707104f411b1567ba2282e76eb5e156a5fb
+55015,WI,Calumet,tested,82,55015_2026.zip,109,206e66c5cd2dbdb583439df1ade304fe451afecb4f9bd11c43d00e81da544190
 55017,WI,Chippewa,untested,102,,,
 55019,WI,Clark,untested,102,,,
 55021,WI,Columbia,tested,74,55021_2026.zip,290,3ddafb5a0f54db6f6510bce2c3d64677fb8b78755d22ed09afc73e08059b9683
 55023,WI,Crawford,untested,75,,,
-55025,WI,Dane,tested,68,,,
+55025,WI,Dane,tested,68,55025_2026.zip,397,1335a7bd6a2c0f110270a17ae4d76f9cd42c8f39d326c63127a32862d9fdd728
 55027,WI,Dodge,untested,73,,,
-55029,WI,Door,tested,91,,,
+55029,WI,Door,tested,91,55029_2026.zip,232,25b668684d5bd4fc38631427cf0d8469349e563df352e2b2a6fcf525f2eb0d21
 55031,WI,Douglas,untested,124,,,
-55033,WI,Dunn,tested,96,,,
+55033,WI,Dunn,tested,96,55033_2026.zip,236,aaab83de4c59d99d0a78c025ce7507e0a67dc94eb134ad347c834488c6fd307b
 55035,WI,Eau Claire,untested,96,,,
 55037,WI,Florence,untested,126,,,
 55039,WI,Fond du Lac,untested,77,,,
 55041,WI,Forest,untested,127,,,
 55043,WI,Grant,untested,73,,,
-55045,WI,Green,tested,66,,,
+55045,WI,Green,tested,66,55045_2026.zip,188,e31afb8eff5b9faa26ece37a6daf149f4a82b2660166987e12a246138ca41e7f
 55047,WI,Green Lake,untested,80,,,
 55049,WI,Iowa,untested,75,,,
 55051,WI,Iron,untested,136,,,
@@ -921,7 +921,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55055,WI,Jefferson,untested,67,,,
 55057,WI,Juneau,untested,83,,,
 55059,WI,Kenosha,untested,55,,,
-55061,WI,Kewaunee,tested,84,,,
+55061,WI,Kewaunee,tested,84,55061_2026.zip,108,b11c012dda7484d5e4462d40d07948dee3f9125152d88861989cfb7569f38565
 55063,WI,La Crosse,untested,81,,,
 55065,WI,Lafayette,untested,65,,,
 55067,WI,Langlade,untested,117,,,
@@ -937,7 +937,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55085,WI,Oneida,untested,127,,,
 55087,WI,Outagamie,tested,89,,,
 55089,WI,Ozaukee,untested,64,,,
-55091,WI,Pepin,tested,87,,,
+55091,WI,Pepin,tested,87,55091_2026.zip,127,207beec1481db5ed0d132536045d435504c689a9618f95347fb05e517051a088
 55093,WI,Pierce,tested,86,,,
 55095,WI,Polk,tested,106,,,
 55097,WI,Portage,untested,99,,,
