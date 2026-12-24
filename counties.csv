@@ -680,13 +680,13 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39015,OH,Brown,too little snow,20,,,
 39017,OH,Butler,too little snow,20,,,
 39019,OH,Carroll,untested,37,39019_2026.zip,137,660ab2585c39912c5cccd7cb2c08eb15a6727dfd9a753407b8ff4204aee0e40c
-39021,OH,Champaign,untested,27,,,
-39023,OH,Clark,untested,25,,,
+39021,OH,Champaign,untested,27,39021_2026.zip,196,3736324ba586a5d0d9dff7b6383b7a7def0785faea23410090188fd70411160a
+39023,OH,Clark,untested,25,39023_2026.zip,207,4b742c1aed6f8d43e45810909baa4175d289d76b94e9605d7ff19865298436cf
 39025,OH,Clermont,too little snow,21,,,
 39027,OH,Clinton,too little snow,25,,,
-39029,OH,Columbiana,untested,42,,,
-39031,OH,Coshocton,untested,27,,,
-39033,OH,Crawford,untested,42,,,
+39029,OH,Columbiana,untested,42,39029_2026.zip,178,5842663e4ae91fc369e7507625a2a9234fb78ad86ba431723f3eae23eab41c9c
+39031,OH,Coshocton,untested,27,39031_2026.zip,170,e24dc16cdcdbd1ff4fe8c448626274a56092dbbfa59b93e2c8b149a3aeb9a62f
+39033,OH,Crawford,untested,42,39033_2026.zip,110,10f2960b77970122f1416381bafdfc2505071c453319de3801f0caf2d019a347
 39035,OH,Cuyahoga,untested,54,,,
 39037,OH,Darke,too little snow,24,,,
 39039,OH,Defiance,tested,39,39039_2026.zip,176,af8c5e359747dd393bf8a2d2be8ae426e349c9c3b14d9a812a3033a8dd461eda
@@ -699,18 +699,18 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39053,OH,Gallia,too little snow,17,,,
 39055,OH,Geauga,untested,72,,,
 39057,OH,Greene,too little snow,24,,,
-39059,OH,Guernsey,untested,25,,,
+39059,OH,Guernsey,untested,25,39059_2026.zip,167,972738f12ac31421ff3c565d49365e89dd862833e58883f7aca63af17dcadfb0
 39061,OH,Hamilton,too little snow,22,,,
 39063,OH,Hancock,tested,35,39063_2026.zip,218,737b3b5ff35784556379135d75ab5b85d749ec07f9bc9dc523b9f2859f44785f
 39065,OH,Hardin,tested,33,39065_2026.zip,193,c54a6fc8fa23cc6f1b279b5644b8acbeb9b752b2bd90cade8c9cd7228878f0bd
-39067,OH,Harrison,untested,32,,,
+39067,OH,Harrison,untested,32,39067_2026.zip,127,07cccad942bdf069e4e7e643b5abb38b07edeff8550f93c9b790d6205b84637b
 39069,OH,Henry,tested,36,39069_2026.zip,177,cdc1a9224a0f951f28ecdcc505d40a7c96460b52abdc39a697453773233c78db
 39071,OH,Highland,too little snow,21,,,
 39073,OH,Hocking,too little snow,21,,,
-39075,OH,Holmes,untested,33,,,
+39075,OH,Holmes,untested,33,39075_2026.zip,128,d8d6990620faeb40a3eeb68032f45b19a6e79921a17230fc92b55f70248e9449
 39077,OH,Huron,untested,45,,,
 39079,OH,Jackson,too little snow,20,,,
-39081,OH,Jefferson,untested,29,,,
+39081,OH,Jefferson,untested,29,39081_2026.zip,149,6bfc6dbbacc6b05cd36e243c9ffe49632c0acb77e5fafc6e868abd046034b6e4
 39083,OH,Knox,untested,37,,,
 39085,OH,Lake,untested,70,,,
 39087,OH,Lawrence,too little snow,12,,,
@@ -720,7 +720,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39095,OH,Lucas,tested,41,39095_2026.zip,219,b49fbeb265da2d9449faa5b21f5fa5f8c371aacdd3e9b184f87a514e179e7222
 39097,OH,Madison,untested,29,,,
 39099,OH,Mahoning,untested,47,,,
-39101,OH,Marion,untested,41,,,
+39101,OH,Marion,untested,41,39101_2026.zip,144,89879dffaf013ba6f66edfdb4c1e57b83cd3a592643302203ece6f55262d7634
 39103,OH,Medina,untested,51,,,
 39105,OH,Meigs,too little snow,21,,,
 39107,OH,Mercer,tested,31,39107_2026.zip,153,8e0faf620be1e1340876c99cacd98f0954924d9ca0ca7245462daa3616840b6f
@@ -728,24 +728,24 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39111,OH,Monroe,too little snow,24,,,
 39113,OH,Montgomery,too little snow,22,,,
 39115,OH,Morgan,too little snow,21,,,
-39117,OH,Morrow,untested,38,,,
+39117,OH,Morrow,untested,38,39117_2026.zip,134,c26d05b7fa25ce85a85fbcad04d165a50539f9f54ac7260e3472bf66a974aa4e
 39119,OH,Muskingum,too little snow,25,,,
 39121,OH,Noble,too little snow,23,,,
 39123,OH,Ottawa,tested,41,39123_2026.zip,143,2df39a74275db6bf4a9a2d72a0893583a436ba2e3bded9ae7d3dddf1d559883e
 39125,OH,Paulding,tested,37,39125_2026.zip,136,3f8b1d5f3e24d3cd35af37f8d5952f703df2ffe698a717564ab625324e54d107
-39127,OH,Perry,untested,26,,,
+39127,OH,Perry,untested,26,39127_2026.zip,144,6dda39db4b5c43cc44353708c18f58cf6806ef9703b07964bb9a7718e1f4e1fa
 39129,OH,Pickaway,too little snow,23,,,
 39131,OH,Pike,too little snow,21,,,
 39133,OH,Portage,untested,54,,,
 39135,OH,Preble,too little snow,21,,,
 39137,OH,Putnam,tested,26,39137_2026.zip,205,d563640100d5fa73bb1723aaddd53fc63de492ba33d58172f80fa27a56e399f5
-39139,OH,Richland,untested,45,,,
+39139,OH,Richland,untested,45,39139_2026.zip,156,ee0c14ba0348c4584edbc8c96c8d970b987889ad35091169ef7e09920b33b85f
 39141,OH,Ross,too little snow,22,,,
 39143,OH,Sandusky,tested,37,39143_2026.zip,147,bea4e0972f6e419e3dd9408bfab6480d448eaf009f668032e3aa1d5eafeee162
 39145,OH,Scioto,too little snow,13,,,
 39147,OH,Seneca,tested,43,39147_2026.zip,164,123d8006ec100cd808475858e5a4125b96fd0e803e063b8254e3438ab2181c8e
 39149,OH,Shelby,too little snow,23,,,
-39151,OH,Stark,untested,47,,,
+39151,OH,Stark,untested,47,39151_2026.zip,177,db909ca2fb3afe3a72b0663c2c3def1065dc5390c0cfa6fdf0d816a335bd00ee
 39153,OH,Summit,untested,52,,,
 39155,OH,Trumbull,untested,53,,,
 39157,OH,Tuscarawas,untested,35,,,
@@ -754,7 +754,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39163,OH,Vinton,too little snow,22,,,
 39165,OH,Warren,too little snow,21,,,
 39167,OH,Washington,too little snow,19,,,
-39169,OH,Wayne,untested,46,,,
+39169,OH,Wayne,untested,46,39169_2026.zip,151,9f337d391e6a5e04c7c086f88a88bb2227aae46f1428868e5b26d8665171cb56
 39171,OH,Williams,tested,46,39171_2026.zip,151,6aa9da80c0244f185520693f13a8d23452ea05c03675f9c5499d96f2d8529505
 39173,OH,Wood,tested,37,39173_2026.zip,262,da2503d7cb640592ebea78cd5f90bd9ed59e65aac3b342c9bacbe20937a863ef
 39175,OH,Wyandot,tested,38,39175_2026.zip,142,33c350ecfa7ae612e805378b5b42129bf3314afe85bd29c1a39763f99d7d0b28
@@ -825,42 +825,42 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 42129,PA,Westmoreland,untested,48,,,
 42131,PA,Wyoming,untested,63,,,
 42133,PA,York,untested,25,,,
-46003,SD,Aurora,untested,61,,,
-46005,SD,Beadle,untested,74,,,
-46007,SD,Bennett,untested,53,,,
-46009,SD,Bon Homme,untested,58,,,
-46011,SD,Brookings,untested,84,,,
-46013,SD,Brown,untested,86,,,
-46015,SD,Brule,untested,63,,,
-46017,SD,Buffalo,untested,66,,,
-46019,SD,Butte,untested,68,,,
-46021,SD,Campbell,untested,88,,,
-46023,SD,Charles Mix,untested,57,,,
-46025,SD,Clark,untested,87,,,
-46027,SD,Clay,untested,65,,,
-46029,SD,Codington,untested,95,,,
-46031,SD,Corson,untested,80,,,
-46033,SD,Custer,untested,58,,,
-46035,SD,Davison,untested,69,,,
-46037,SD,Day,untested,94,,,
-46039,SD,Deuel,untested,102,,,
-46041,SD,Dewey,untested,74,,,
-46043,SD,Douglas,untested,58,,,
-46045,SD,Edmunds,untested,91,,,
-46047,SD,Fall River,untested,55,,,
-46049,SD,Faulk,untested,80,,,
-46051,SD,Grant,untested,96,,,
-46053,SD,Gregory,untested,58,,,
-46055,SD,Haakon,untested,65,,,
-46057,SD,Hamlin,untested,90,,,
-46059,SD,Hand,untested,62,,,
-46061,SD,Hanson,untested,62,,,
-46063,SD,Harding,untested,72,,,
-46065,SD,Hughes,untested,64,,,
-46067,SD,Hutchinson,untested,63,,,
-46069,SD,Hyde,untested,47,,,
+46003,SD,Aurora,untested,61,46003_2026.zip,176,5353f4dd003a45eec21fd725ad1268b7fe5799cb3cf787e5634e0801d2d02f5d
+46005,SD,Beadle,untested,74,46005_2026.zip,309,868379a5423af43751e51c715a5d7f5561f942f909f96289fed8573699195bc3
+46007,SD,Bennett,untested,53,46007_2026.zip,369,3cddcf819e7cf476d683cba2024c17fb9c4c833183e8ca60328e688ac000b0b5
+46009,SD,Bon Homme,untested,58,46009_2026.zip,180,1d5f1b334cf559c8160f4f4037edd102e43d817fa6e466ecf37c242c1bb0f08c
+46011,SD,Brookings,untested,84,46011_2026.zip,211,1990f37b8247b7c28ac74de4fff0ae18078b2b16fcde371cb7f991d5eed80ebd
+46013,SD,Brown,untested,86,46013_2026.zip,423,d7502f263ec091fcecdc8217e0fef43e508d1a9e929ae2720936fd3e09e1ba9c
+46015,SD,Brule,untested,63,46015_2026.zip,230,084a40b74572d508f664a2f2941ee70788fe73e68b3a54bbfb796cbaac2baa3e
+46017,SD,Buffalo,untested,66,46017_2026.zip,134,87b9eca77391fc772dc94d3e6cad23843ff6a3b81d94914d023055123d9c45d3
+46019,SD,Butte,untested,68,46019_2026.zip,547,0124a4422d7682143f15db9852a7c9ce2b6226ad3e07fd7c57d328d60e2e7ca9
+46021,SD,Campbell,untested,88,46021_2026.zip,217,afbf5eeb9aa8bdde379853f40389daf0106dc91b4c2b0d98fe493bf53066f1c7
+46023,SD,Charles Mix,untested,57,46023_2026.zip,412,67946ba5285ca0fa2c6d0a1bb0965860c802f382b3d3ca541c12216f81c7f360
+46025,SD,Clark,untested,87,46025_2026.zip,241,38eb32dd043c187701ebd286bf459db6ef0f4a803756cb090ae585f90c25b2b6
+46027,SD,Clay,untested,65,46027_2026.zip,127,024e7260d6beb160da8a1c0626f737cea60fb6c89fcc2eeeadd5610e9d9291cf
+46029,SD,Codington,untested,95,46029_2026.zip,181,640795c5e9b14030260968342e7c52f2d83f8e25056070c24ad85145a235a27c
+46031,SD,Corson,untested,80,46031_2026.zip,768,c0e874d5acb5897d538aacd4e9cf23fdfcb10c9826fb5ffd87c4f47dd5f8605f
+46033,SD,Custer,untested,58,46033_2026.zip,423,713bc76963a399cbcf497cdb0e6ba365927f41c2d77d5c9203f145d37d579160
+46035,SD,Davison,untested,69,46035_2026.zip,110,73efe0810e36e7735620a4b09fa33c4bd97207a9f2697cf37ba6e707ed932d18
+46037,SD,Day,untested,94,46037_2026.zip,272,25fc4955a51e1648ea49f2ba9f7a39c94cf42ebe4d9d6b89e953bc43a5fa4f93
+46039,SD,Deuel,untested,102,46039_2026.zip,168,f975748f79e1d67c6c64981b7fc80dccced90de02e87bcf34b0c4d2a92850842
+46041,SD,Dewey,untested,74,46041_2026.zip,742,9534ded4c6dfa438d0d66e06abe96c24fb88f43736d54d7443830a1f14c168c6
+46043,SD,Douglas,untested,58,46043_2026.zip,133,dc2d46700248a2602bd8d54842678df93d06cfa25d34828331f89bf8db54d496
+46045,SD,Edmunds,untested,91,46045_2026.zip,277,b982a138e03bf4181a9e33f54370dff449661f405b1c454b325944be0e7257f6
+46047,SD,Fall River,untested,55,46047_2026.zip,438,65e4c7e7304b81032ef5db39852da5e8d328f05da5b129726c574411d617480a
+46049,SD,Faulk,untested,80,46049_2026.zip,237,b7f08b6ed8d41e5aab98a7890b6dd5302e246aee6f6f8ff3477f19be309ab062
+46051,SD,Grant,untested,96,46051_2026.zip,184,cf04c8d907c841a5cffd91aacb40e8dbce327ee3ce59a2412adb22005b56e1e3
+46053,SD,Gregory,untested,58,46053_2026.zip,312,773d9ddea73ae07b1637f3839c23123601f4a869dee4113d1716bcea5b7a9a0e
+46055,SD,Haakon,untested,65,46055_2026.zip,606,e0eb25fe10544d92a8bb27193ea7ee352cc06a8a31f5bc0a4869b6d64568ecf5
+46057,SD,Hamlin,untested,90,46057_2026.zip,140,c25de8e10c38cefb484ecaee51f7290cf1c95c8e5c5cec297d09702893493e6e
+46059,SD,Hand,untested,62,46059_2026.zip,331,000c11718a2569f566db9802cc33ed66e98f4115467fa48c977f6087d02abb72
+46061,SD,Hanson,untested,62,46061_2026.zip,115,21bd5ba00b15d72035c9049f667bc5bc5cc6f458d0fc90c01485dffd77f338aa
+46063,SD,Harding,untested,72,46063_2026.zip,633,c2a2a544650ece415562fae8643efadba388d0ff15d2a010855431165d827529
+46065,SD,Hughes,untested,64,46065_2026.zip,272,2e19d88862d395cf21aee3299f8fefde56de5e5713273e1f441fc86ec86410ff
+46067,SD,Hutchinson,untested,63,46067_2026.zip,208,578f0e4fc25dc3bf5a6a95c076756730ba2960825dae72b7d407b4e4eb21ea67
+46069,SD,Hyde,untested,47,46069_2026.zip,209,033d67f61660c2302dbd07357a7db4e144483cda4b7bddee033957fd0c2c577c
 46071,SD,Jackson,untested,51,,,
-46073,SD,Jerauld,untested,69,,,
+46073,SD,Jerauld,untested,69,46073_2026.zip,132,0da3189013dd49ee490980164ade08a03208739b5ef59a0b0cd678fc8532a2fb
 46075,SD,Jones,untested,60,,,
 46077,SD,Kingsbury,untested,86,,,
 46079,SD,Lake,untested,76,,,
