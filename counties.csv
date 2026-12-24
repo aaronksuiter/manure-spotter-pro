@@ -205,93 +205,93 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 18005,IN,Bartholomew,too little snow,20,,,
 18007,IN,Benton,untested,33,18007_2026.zip,105,467aebdf11f6a85a973a356a091b1f2d39829dc29cab86baaf3648a3fcc4ac4c
 18009,IN,Blackford,untested,36,18009_2026.zip,46,29daf0a2069a6e54deea026ef7fc0cd51b89f88f7fd415c6091ddcce8b554bea
-18011,IN,Boone,untested,27,,,
+18011,IN,Boone,untested,27,18011_2026.zip,116,5192354adacd250d38b8b21774c3cd01366ecacf493a99f22e9f67a4a56426b4
 18013,IN,Brown,too little snow,23,,,
-18015,IN,Carroll,untested,29,,,
-18017,IN,Cass,untested,34,,,
+18015,IN,Carroll,untested,29,18015_2026.zip,110,b0f73fb53299fe6e8f467b8d388a8c2b3ccec62bb9792bf3059c2bf89b15f5b2
+18017,IN,Cass,untested,34,18017_2026.zip,123,c2b0e125eac7a7a2d79ce052c43450adc73fd260eb9ec6652a2159f5d631b71f
 18019,IN,Clark,too little snow,12,,,
 18021,IN,Clay,too little snow,21,,,
-18023,IN,Clinton,untested,29,,,
+18023,IN,Clinton,untested,29,18023_2026.zip,111,95052a9334a24213f2057e444bc44ee275861ef2eb0cb4abb0832534c56e1b5d
 18025,IN,Crawford,too little snow,11,,,
 18027,IN,Daviess,too little snow,14,,,
-18033,IN,DeKalb,untested,42,,,
+18033,IN,DeKalb,untested,42,18033_2026.zip,100,9f4dd81b3feda3ad6555ba58038b0d948997f2ec1c03ac803c1beb0d900290f7
 18029,IN,Dearborn,too little snow,21,,,
 18031,IN,Decatur,too little snow,22,,,
-18035,IN,Delaware,untested,31,,,
+18035,IN,Delaware,untested,31,18035_2026.zip,103,a5131dab0e255d8862bbb5ee1f77b68a5681acd6a6d0b9702ab8c8e69811f137
 18037,IN,Dubois,too little snow,13,,,
-18039,IN,Elkhart,untested,48,,,
-18041,IN,Fayette,untested,26,,,
+18039,IN,Elkhart,untested,48,18039_2026.zip,128,c2ee90797799da30279734cf65280a149af1215e3a58ec006374eae58467b538
+18041,IN,Fayette,untested,26,18041_2026.zip,67,69b5b74b538401fa43094d74beee82dd39e391f69c8401008344f018d0643d43
 18043,IN,Floyd,too little snow,11,,,
-18045,IN,Fountain,untested,28,,,
+18045,IN,Fountain,untested,28,18045_2026.zip,124,e8405b16c87c6acbe43d6232fe9f1b1cb68999f4e554a5ef15a5b203b90c210d
 18047,IN,Franklin,too little snow,24,,,
-18049,IN,Fulton,untested,39,,,
+18049,IN,Fulton,untested,39,18049_2026.zip,128,e5120d859737b3ddab46aa937297a1816b68edaedb52d6afb943e11fd65eddd6
 18051,IN,Gibson,too little snow,12,,,
-18053,IN,Grant,untested,32,,,
+18053,IN,Grant,untested,32,18053_2026.zip,110,3dd202d5f39b9e8d9c74c07b9aa9f907f545b713486efa7b01d2f51849a7cc3d
 18055,IN,Greene,too little snow,17,,,
-18057,IN,Hamilton,untested,28,,,
-18059,IN,Hancock,untested,26,,,
+18057,IN,Hamilton,untested,28,18057_2026.zip,115,b9a1280518e6bdc50152d08d0ed613ef65f1b2799b4b5fb726ce62782fc9b57b
+18059,IN,Hancock,untested,26,18059_2026.zip,93,53877772f654f5a650b4073455c159a6d1809ce9df1b600428f7851804690e94
 18061,IN,Harrison,too little snow,10,,,
-18063,IN,Hendricks,untested,26,,,
-18065,IN,Henry,untested,29,,,
-18067,IN,Howard,untested,33,,,
-18069,IN,Huntington,untested,36,,,
+18063,IN,Hendricks,untested,26,18063_2026.zip,120,6656ed65c9d25a13b3fb6a4275dafdbc87f7d661730be19ec55b959fc4142cd5
+18065,IN,Henry,untested,29,18065_2026.zip,109,35fea466c11400c3cef578157a224d1a6c1f9b67788ed1038374fd28ff4d9ad2
+18067,IN,Howard,untested,33,18067_2026.zip,96,8e5fe11dc3fdbd1437d779b1e2f41e2ff290532f24f9002c88f3d4cce2cc51fd
+18069,IN,Huntington,untested,36,18069_2026.zip,104,702302ffc6f82b8d9f3da0c26eecec4459258df2134bf01a640e371f59585b14
 18071,IN,Jackson,too little snow,17,,,
-18073,IN,Jasper,untested,37,,,
-18075,IN,Jay,untested,34,,,
+18073,IN,Jasper,untested,37,18073_2026.zip,169,e0a137631fe3117e1b5fab88841be72e0aabc5175b8f38994720d0b11212f139
+18075,IN,Jay,untested,34,18075_2026.zip,106,9da3583210e0025364a0bc115d77f79a21ffec66820d632c1a5866fbf23c7776
 18077,IN,Jefferson,too little snow,17,,,
 18079,IN,Jennings,too little snow,17,,,
 18081,IN,Johnson,too little snow,22,,,
 18083,IN,Knox,too little snow,13,,,
-18085,IN,Kosciusko,untested,40,,,
-18087,IN,LaGrange,untested,48,,,
-18091,IN,LaPorte,untested,49,,,
-18089,IN,Lake,untested,34,,,
+18085,IN,Kosciusko,untested,40,18085_2026.zip,154,e22532cf0567ef3b6a9acd2459dcc5fc33eaa20689b19e1692f4a72c366cebff
+18087,IN,LaGrange,untested,48,18087_2026.zip,109,b0cbb3c3d0d324d6afddd47b4af5a12760da147c90e4f74842641b426d26bb48
+18091,IN,LaPorte,untested,49,18091_2026.zip,184,16a06517eea29564d02434c6e601a8674aafff9edd5b39fc3f8f247a43640ef2
+18089,IN,Lake,untested,34,18089_2026.zip,152,69c44392beef2e4f23e1adf06e466740ce4437ea83aa843483ba9cf914d0bfcb
 18093,IN,Lawrence,too little snow,14,,,
-18095,IN,Madison,untested,27,,,
-18097,IN,Marion,untested,26,,,
-18099,IN,Marshall,untested,47,,,
+18095,IN,Madison,untested,27,18095_2026.zip,123,99815e58db546f5974e647581efd467cfd14d5f5f6dd44bbe1fb7299ed084656
+18097,IN,Marion,untested,26,18097_2026.zip,124,ad445a7de8d255e15374f2851e9c7a8dacf955b2dbeb36bd99a2b4acd4a658eb
+18099,IN,Marshall,untested,47,18099_2026.zip,122,c0de5e9bbee8895235eb573bfb68f1ee9ccc13607579ec4237b637425e060dec
 18101,IN,Martin,too little snow,15,,,
-18103,IN,Miami,untested,30,,,
+18103,IN,Miami,untested,30,18103_2026.zip,113,aace95e62937073d5bdb23a6046d1e98d6e13e31ca61af9c11210066e5832811
 18105,IN,Monroe,too little snow,20,,,
-18107,IN,Montgomery,untested,28,,,
+18107,IN,Montgomery,untested,28,18107_2026.zip,130,fc3402ae3979c28570609a07b43f0ef11b4fd7b0a88d9c5872fc6372f78345d4
 18109,IN,Morgan,too little snow,22,,,
-18111,IN,Newton,untested,37,,,
-18113,IN,Noble,untested,44,,,
+18111,IN,Newton,untested,37,18111_2026.zip,118,3f37be431a3c1f8d4f82d6b0ce3bcb3b4690ff3d90a46a2ccd639315c8709b1a
+18113,IN,Noble,untested,44,18113_2026.zip,111,74d13742382d7fcc78fba23c6b22e0b0b0d941e44d2ec8e7e0aee8acdd640b4c
 18115,IN,Ohio,too little snow,20,,,
 18117,IN,Orange,too little snow,14,,,
 18119,IN,Owen,too little snow,20,,,
 18121,IN,Parke,too little snow,24,,,
 18123,IN,Perry,too little snow,9,,,
 18125,IN,Pike,too little snow,12,,,
-18127,IN,Porter,untested,43,,,
+18127,IN,Porter,untested,43,18127_2026.zip,133,74f933ebe2b29e858cd90c1e78a34f8f64cf342e630a12c7184252bc62e0def2
 18129,IN,Posey,too little snow,10,,,
-18131,IN,Pulaski,untested,38,,,
+18131,IN,Pulaski,untested,38,18131_2026.zip,114,370691e37ab5bc2e3f308952128bb263ac26f34c74f060f4c9a6e69217ec196d
 18133,IN,Putnam,too little snow,25,,,
-18135,IN,Randolph,untested,30,,,
+18135,IN,Randolph,untested,30,18135_2026.zip,121,f9b47f194ee920d890beca23e1adaf489835ad608314ce1786fd14a325f452fb
 18137,IN,Ripley,too little snow,20,,,
-18139,IN,Rush,untested,25,,,
+18139,IN,Rush,untested,25,18139_2026.zip,108,e834aa90817ceec0f91495150067b3077be91154727ef76e3abd2f591ff677c1
 18143,IN,Scott,too little snow,15,,,
 18145,IN,Shelby,too little snow,19,,,
 18147,IN,Spencer,too little snow,10,,,
-18141,IN,St. Joseph,untested,50,,,
-18149,IN,Starke,untested,38,,,
-18151,IN,Steuben,untested,50,,,
+18141,IN,St. Joseph,untested,50,18141_2026.zip,134,cb10fd8984ffbeb714b8cae39720062fc57461642b6691f90eb5391b31c80433
+18149,IN,Starke,untested,38,18149_2026.zip,98,f02a1fd27baec06dab793078f4a6d4b3aa3031afafd0fdec55e3b86b6435213d
+18151,IN,Steuben,untested,50,18151_2026.zip,93,0c768a2e585079a27a5173c87db452362a6ecc251cc11230b89ab64991b6603a
 18153,IN,Sullivan,too little snow,18,,,
 18155,IN,Switzerland,too little snow,16,,,
-18157,IN,Tippecanoe,untested,31,,,
-18159,IN,Tipton,untested,30,,,
-18161,IN,Union,untested,28,,,
+18157,IN,Tippecanoe,untested,31,18157_2026.zip,129,b5b08b8627e0a8557cf8240b7c9f2a4d19a0bb0c3cf32b2f0594a828c21134f0
+18159,IN,Tipton,untested,30,18159_2026.zip,73,226aa57887b52f00fb26b8ec53f44a1d5f6661cac63688177e0ef99cae77f1df
+18161,IN,Union,untested,28,18161_2026.zip,47,f0061337cd1a4c8db5c87a84cd438c62bb1279ea31af979db462a7b33c96d787
 18163,IN,Vanderburgh,too little snow,9,,,
-18165,IN,Vermillion,untested,27,,,
+18165,IN,Vermillion,untested,27,18165_2026.zip,100,150c715906ac5727baf547f3d4a3eec8dddc5cc403511ffb23200d08f5858de6
 18167,IN,Vigo,too little snow,23,,,
-18169,IN,Wabash,untested,37,,,
-18171,IN,Warren,untested,27,,,
+18169,IN,Wabash,untested,37,18169_2026.zip,118,ee2873fa516b1c8817450ee22c59da14a8bad1c7b5d3e274e4fdd7041c3de642
+18171,IN,Warren,untested,27,18171_2026.zip,117,f328cdca2ef2ebd0f2eed79e02aadc8450640927589eb3780da064fc79a2ec8b
 18173,IN,Warrick,too little snow,11,,,
 18175,IN,Washington,too little snow,12,,,
-18177,IN,Wayne,untested,25,,,
-18179,IN,Wells,untested,36,,,
-18181,IN,White,untested,34,,,
-18183,IN,Whitley,untested,39,,,
+18177,IN,Wayne,untested,25,18177_2026.zip,119,089249951730866a5fbf2c8e5e2e95a54d2df7680cfa196d3725e154ce8fdcf2
+18179,IN,Wells,untested,36,18179_2026.zip,124,7aaa926f92486143ed4b39de93809c03a7027c170e22212049bdf42154def345
+18181,IN,White,untested,34,18181_2026.zip,147,86b767eb88fc853f8c9ed8885b14a4850b417809b60fa8cd37ec270274949c48
+18183,IN,Whitley,untested,39,18183_2026.zip,104,864427a30643c05c7eff58443ece637c4695b17533ef42f1c3ab14c0d4b1f9c9
 26001,MI,Alcona,untested,102,26001_2026.zip,225,e8ebdfeec9dbfd268bf52ea7aea164a0c7515516605c48038cae3df7ba607d9f
 26003,MI,Alger,untested,142,26003_2026.zip,295,405c24a7a4df686f81441c2978eaf8420dc96272aeb65711949b33ced4d6c94d
 26005,MI,Allegan,untested,67,26005_2026.zip,231,4eedb690ba2405a6898987a9e27f4d30cc7b01370dd909b7b120af3e10abc5f9
@@ -672,14 +672,14 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 36123,NY,Yates,untested,73,,,
 39001,OH,Adams,too little snow,17,,,
 39003,OH,Allen,tested,27,39003_2026.zip,179,76c63f4672cf4c3603ad3540e089e969ef278ceb39ed989380d21b9619c7f442
-39005,OH,Ashland,untested,44,,,
+39005,OH,Ashland,untested,44,39005_2026.zip,142,b01f238ecea4735abbe24a94fa06b65a6827611b9b25a107abeac2c2f4416cb7
 39007,OH,Ashtabula,untested,67,,,
 39009,OH,Athens,too little snow,20,,,
 39011,OH,Auglaize,tested,26,39011_2026.zip,215,da9bd4852ca9514ab9215f73a024f59e88df3361b8438203e420f3eace06b01b
-39013,OH,Belmont,untested,26,,,
+39013,OH,Belmont,untested,26,39013_2026.zip,166,94d37f178e41728f74562b19807c676dc5cd305cf2e1f48503f180c9753118dd
 39015,OH,Brown,too little snow,20,,,
 39017,OH,Butler,too little snow,20,,,
-39019,OH,Carroll,untested,37,,,
+39019,OH,Carroll,untested,37,39019_2026.zip,137,660ab2585c39912c5cccd7cb2c08eb15a6727dfd9a753407b8ff4204aee0e40c
 39021,OH,Champaign,untested,27,,,
 39023,OH,Clark,untested,25,,,
 39025,OH,Clermont,too little snow,21,,,
