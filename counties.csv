@@ -731,33 +731,33 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39117,OH,Morrow,untested,38,,,
 39119,OH,Muskingum,too little snow,25,,,
 39121,OH,Noble,too little snow,23,,,
-39123,OH,Ottawa,tested,41,,,
-39125,OH,Paulding,tested,37,,,
+39123,OH,Ottawa,tested,41,39123_2026.zip,143,2df39a74275db6bf4a9a2d72a0893583a436ba2e3bded9ae7d3dddf1d559883e
+39125,OH,Paulding,tested,37,39125_2026.zip,136,3f8b1d5f3e24d3cd35af37f8d5952f703df2ffe698a717564ab625324e54d107
 39127,OH,Perry,untested,26,,,
 39129,OH,Pickaway,too little snow,23,,,
 39131,OH,Pike,too little snow,21,,,
 39133,OH,Portage,untested,54,,,
 39135,OH,Preble,too little snow,21,,,
-39137,OH,Putnam,tested,26,,,
+39137,OH,Putnam,tested,26,39137_2026.zip,205,d563640100d5fa73bb1723aaddd53fc63de492ba33d58172f80fa27a56e399f5
 39139,OH,Richland,untested,45,,,
 39141,OH,Ross,too little snow,22,,,
-39143,OH,Sandusky,tested,37,,,
+39143,OH,Sandusky,tested,37,39143_2026.zip,147,bea4e0972f6e419e3dd9408bfab6480d448eaf009f668032e3aa1d5eafeee162
 39145,OH,Scioto,too little snow,13,,,
-39147,OH,Seneca,tested,43,,,
+39147,OH,Seneca,tested,43,39147_2026.zip,164,123d8006ec100cd808475858e5a4125b96fd0e803e063b8254e3438ab2181c8e
 39149,OH,Shelby,too little snow,23,,,
 39151,OH,Stark,untested,47,,,
 39153,OH,Summit,untested,52,,,
 39155,OH,Trumbull,untested,53,,,
 39157,OH,Tuscarawas,untested,35,,,
 39159,OH,Union,untested,34,,,
-39161,OH,Van Wert,tested,25,,,
+39161,OH,Van Wert,tested,25,39161_2026.zip,148,d7be6864c98f096b5771f2a1cea10fc269078dc2740d7054c4c56bc24ef1229b
 39163,OH,Vinton,too little snow,22,,,
 39165,OH,Warren,too little snow,21,,,
 39167,OH,Washington,too little snow,19,,,
 39169,OH,Wayne,untested,46,,,
-39171,OH,Williams,tested,46,,,
-39173,OH,Wood,tested,37,,,
-39175,OH,Wyandot,tested,38,,,
+39171,OH,Williams,tested,46,39171_2026.zip,151,6aa9da80c0244f185520693f13a8d23452ea05c03675f9c5499d96f2d8529505
+39173,OH,Wood,tested,37,39173_2026.zip,262,da2503d7cb640592ebea78cd5f90bd9ed59e65aac3b342c9bacbe20937a863ef
+39175,OH,Wyandot,tested,38,39175_2026.zip,142,33c350ecfa7ae612e805378b5b42129bf3314afe85bd29c1a39763f99d7d0b28
 42001,PA,Adams,untested,31,,,
 42003,PA,Allegheny,untested,31,,,
 42005,PA,Armstrong,untested,50,,,
