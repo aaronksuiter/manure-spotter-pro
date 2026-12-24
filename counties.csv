@@ -300,7 +300,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 26011,MI,Arenac,untested,91,,,
 26013,MI,Baraga,untested,155,,,
 26015,MI,Barry,untested,69,,,
-26017,MI,Bay,tested,77,,,
+26017,MI,Bay,tested,77,26017_2026.zip,156,9ffa76eecb9e12acb97f4c86a5dae5847b536f502c564208017d7be9b1cff7b3
 26019,MI,Benzie,untested,107,,,
 26021,MI,Berrien,untested,54,,,
 26023,MI,Branch,untested,52,,,
@@ -320,15 +320,15 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 26051,MI,Gladwin,untested,93,,,
 26053,MI,Gogebic,untested,141,,,
 26055,MI,Grand Traverse,untested,108,,,
-26057,MI,Gratiot,tested,72,,,
-26059,MI,Hillsdale,tested,48,,,
+26057,MI,Gratiot,tested,72,26057_2026.zip,158,1b11106940b102546435747c9a0bd09788cf3b254ad615961af33b1b3f796373
+26059,MI,Hillsdale,tested,48,26059_2026.zip,211,a7212489bbb055fb2fdfcea1cada5b3ccc4bef0cafe84bb98fe1016619db6f40
 26061,MI,Houghton,untested,148,,,
-26063,MI,Huron,tested,75,,,
+26063,MI,Huron,tested,75,26063_2026.zip,277,14f21b393c7e58410288ce2bfe7804518cc7a85b7b2f3252b8611061b87358c3
 26065,MI,Ingham,untested,67,,,
 26067,MI,Ionia,untested,75,,,
 26069,MI,Iosco,untested,91,,,
 26071,MI,Iron,untested,136,,,
-26073,MI,Isabella,tested,84,,,
+26073,MI,Isabella,tested,84,26073_2026.zip,161,10754bf15eaee6313d90565657e14ca9e127ed803ae987a2659259ae4920775e
 26075,MI,Jackson,untested,57,,,
 26077,MI,Kalamazoo,untested,59,,,
 26079,MI,Kalkaska,untested,118,,,
@@ -337,7 +337,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 26085,MI,Lake,untested,99,,,
 26087,MI,Lapeer,untested,60,,,
 26089,MI,Leelanau,untested,110,,,
-26091,MI,Lenawee,tested,48,,,
+26091,MI,Lenawee,tested,48,26091_2026.zip,311,495fa466dcdf64710f354c5198f61d79f6d9c00ea25ed644b7ed5b81391d5e16
 26093,MI,Livingston,untested,62,,,
 26095,MI,Luce,untested,132,,,
 26097,MI,Mackinac,untested,122,,,
@@ -926,7 +926,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55065,WI,Lafayette,untested,65,,,
 55067,WI,Langlade,untested,117,,,
 55069,WI,Lincoln,untested,118,,,
-55071,WI,Manitowoc,tested,80,,,
+55071,WI,Manitowoc,tested,80,55071_2026.zip,179,c43620514b11eaffb48d9586e0f54d1e522be1e534ff1f185c6cd25f206e1c52
 55073,WI,Marathon,tested,110,55073_2026.zip,501,379029d6cba35744cc20b2b98813e15fe0eca518db25c3550815df38e6dff9dc
 55075,WI,Marinette,untested,114,,,
 55077,WI,Marquette,untested,82,,,
@@ -938,8 +938,8 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55087,WI,Outagamie,tested,89,,,
 55089,WI,Ozaukee,untested,64,,,
 55091,WI,Pepin,tested,87,55091_2026.zip,127,207beec1481db5ed0d132536045d435504c689a9618f95347fb05e517051a088
-55093,WI,Pierce,tested,86,,,
-55095,WI,Polk,tested,106,,,
+55093,WI,Pierce,tested,86,55093_2026.zip,175,a4343c65d6f6a659465008b7d586809bef3072244a915f69f81e3bd0c958bffd
+55095,WI,Polk,tested,106,55095_2026.zip,294,568c846bef7d49994b3bbd513611f684a2072ac801837cefa3e5f4b874f698f5
 55097,WI,Portage,untested,99,,,
 55099,WI,Price,untested,123,,,
 55101,WI,Racine,untested,56,,,
@@ -950,7 +950,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55113,WI,Sawyer,untested,118,,,
 55115,WI,Shawano,untested,98,,,
 55117,WI,Sheboygan,untested,74,,,
-55109,WI,St. Croix,tested,97,,,
+55109,WI,St. Croix,tested,97,55109_2026.zip,205,ddc964c8a7356dceaa25184c6f7552a57f475037ad5163acf2718d28c663bfa4
 55119,WI,Taylor,untested,110,,,
 55121,WI,Trempealeau,untested,88,,,
 55123,WI,Vernon,untested,80,,,
