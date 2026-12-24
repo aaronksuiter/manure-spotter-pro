@@ -102,109 +102,109 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 17003,IL,Alexander,too little snow,6,,,
 17005,IL,Bond,too little snow,16,,,
 17007,IL,Boone,untested,58,17007_2026.zip,79,50994542a94f4ba6684ac016c539650888eabdb0c39ad42ba92a15c1ae7c25f3
-17009,IL,Brown,untested,26,,,
-17011,IL,Bureau,untested,42,,,
+17009,IL,Brown,untested,26,17009_2026.zip,103,f1303374b71dc0510fe40157f965ea9f42452dcf9d822e4694821f0f9e561150
+17011,IL,Bureau,untested,42,17011_2026.zip,364,4c79e7c4e32e81f633ebfe30ca0c9b8556e53b8efc4f65eff1c7946b0f07ebeb
 17013,IL,Calhoun,too little snow,18,,,
-17015,IL,Carroll,untested,55,,,
-17017,IL,Cass,untested,27,,,
-17019,IL,Champaign,untested,30,,,
+17015,IL,Carroll,untested,55,17015_2026.zip,215,9f1a88c1a54f2863aced46911add58bc3db2d0824b270150cd459ee4a08995fb
+17017,IL,Cass,untested,27,17017_2026.zip,190,11c1541540092ce1c64e2c305c75b61eeb0eb4f4988b572a07dfc087097bbf72
+17019,IL,Champaign,untested,30,17019_2026.zip,240,5a750a3f7571da0a31cad1ceb7e58c208a245e0fc68f1bfddbd5cce86156ab19
 17021,IL,Christian,too little snow,23,,,
 17023,IL,Clark,too little snow,22,,,
 17025,IL,Clay,too little snow,14,,,
 17027,IL,Clinton,too little snow,13,,,
 17029,IL,Coles,too little snow,25,,,
-17031,IL,Cook,untested,46,,,
+17031,IL,Cook,untested,46,17031_2026.zip,345,f84b84f3be397af226631392aab83ed756748ee3ca69219a614651c4b72b97d0
 17033,IL,Crawford,too little snow,17,,,
 17035,IL,Cumberland,too little snow,20,,,
-17039,IL,De Witt,untested,29,,,
-17037,IL,DeKalb,untested,54,,,
-17041,IL,Douglas,untested,26,,,
-17043,IL,DuPage,untested,47,,,
-17045,IL,Edgar,untested,26,,,
+17039,IL,De Witt,untested,29,17039_2026.zip,111,e514f6ecb909580189a5a0779864c6945e3241a06aabbd3f1b942cab6d4b96bd
+17037,IL,DeKalb,untested,54,17037_2026.zip,171,8c638e25ed88f13172ec4bae3d830a8b0c729b0aa2a8089482144430a42967d9
+17041,IL,Douglas,untested,26,17041_2026.zip,114,e3c474987de816d6d4ed4a5f6c43a1ef322100d54e488de5f9586fc574b9c467
+17043,IL,DuPage,untested,47,17043_2026.zip,101,007c9310c80ed316a7eb3a7cd8bca8acb79404d53359a7da5b3c6ac91b3cb40b
+17045,IL,Edgar,untested,26,17045_2026.zip,158,46473a90106a69dabd2c1059916e95c936ebaa22eb6a25acbcddec5538cd0501
 17047,IL,Edwards,too little snow,12,,,
 17049,IL,Effingham,too little snow,19,,,
 17051,IL,Fayette,too little snow,19,,,
-17053,IL,Ford,untested,32,,,
+17053,IL,Ford,untested,32,17053_2026.zip,177,22184532346f1cda186af95c3954bac8fc44bac942d69357d9a4bbcb579e273c
 17055,IL,Franklin,too little snow,13,,,
-17057,IL,Fulton,untested,31,,,
+17057,IL,Fulton,untested,31,17057_2026.zip,369,f8eb73625f70e229c888118cee05aea21544462c26b85e4f1632de95d8510943
 17059,IL,Gallatin,too little snow,9,,,
 17061,IL,Greene,too little snow,19,,,
-17063,IL,Grundy,untested,36,,,
+17063,IL,Grundy,untested,36,17063_2026.zip,113,c8ce55bc6c8515b29b1556e7b2d7d65f34956ffbdf0389c7c8306208c3b66c67
 17065,IL,Hamilton,too little snow,13,,,
-17067,IL,Hancock,untested,32,,,
+17067,IL,Hancock,untested,32,17067_2026.zip,233,18022012f032e7242f3beee833b1159480451fcfe466bb55f3c37a6f985f8547
 17069,IL,Hardin,too little snow,8,,,
-17071,IL,Henderson,untested,35,,,
-17073,IL,Henry,untested,42,,,
-17075,IL,Iroquois,untested,33,,,
+17071,IL,Henderson,untested,35,17071_2026.zip,147,4ee09c88234efccf4754f99ef796b1250842a3d28fa42f6930a55e93d1a0b893
+17073,IL,Henry,untested,42,17073_2026.zip,331,0cd6ee3ea4aa5034bfeddf74b3e5afe0e9e297e3705777f6dfb241695343c703
+17075,IL,Iroquois,untested,33,17075_2026.zip,275,4313f23cd791bcda1b98e7392f3829d8190440b6fcd98a0249f802d1e307dbb0
 17077,IL,Jackson,too little snow,10,,,
 17079,IL,Jasper,too little snow,17,,,
 17081,IL,Jefferson,too little snow,13,,,
 17083,IL,Jersey,too little snow,18,,,
-17085,IL,Jo Daviess,untested,59,,,
+17085,IL,Jo Daviess,untested,59,17085_2026.zip,244,1eee828f0f596fa84c972c1cf286ab4f8cf833e03f342e465edca21755faf555
 17087,IL,Johnson,too little snow,9,,,
-17089,IL,Kane,untested,51,,,
-17091,IL,Kankakee,untested,37,,,
-17093,IL,Kendall,untested,43,,,
-17095,IL,Knox,untested,37,,,
-17099,IL,LaSalle,untested,39,,,
-17097,IL,Lake,untested,56,,,
+17089,IL,Kane,untested,51,17089_2026.zip,151,b446bdae4bc39344b721442d8afdb42155e17521484a3b16636762da4cba5aff
+17091,IL,Kankakee,untested,37,17091_2026.zip,188,37db7bdf7aa8a0ac624dbf2d410d31acb0f59af995018da6cc1c12397a837e04
+17093,IL,Kendall,untested,43,17093_2026.zip,83,9ec21175e6730812eaabd6055a4ebd2718a62dd25b86060831885b02b306c31f
+17095,IL,Knox,untested,37,17095_2026.zip,278,1d600aa6a66aa9c0cdc167b34a94ddf61e74cbe286593ca8ebc5d7dada186008
+17099,IL,LaSalle,untested,39,17099_2026.zip,317,1db1cfd39bf16f76a08a31fc5966d8f76bb2cfdc0469bace69fcb714821b76f8
+17097,IL,Lake,untested,56,17097_2026.zip,138,a5cc059f41bf13a604b82a0c43f748ac9530da0847bca1333ae6df9639f5f815
 17101,IL,Lawrence,too little snow,16,,,
-17103,IL,Lee,untested,45,,,
-17105,IL,Livingston,untested,30,,,
+17103,IL,Lee,untested,45,17103_2026.zip,253,4b9119a18d9337165d32cb6dc3ef2a704123ffb17a7a871c8216a59c258af9b1
+17105,IL,Livingston,untested,30,17105_2026.zip,272,43cefa5ac62cd7fd21204d5beafabbcfa572b481cd9ffb7ab9c6e9af15c178a0
 17107,IL,Logan,too little snow,25,,,
 17115,IL,Macon,too little snow,24,,,
 17117,IL,Macoupin,too little snow,20,,,
 17119,IL,Madison,too little snow,14,,,
 17121,IL,Marion,too little snow,16,,,
-17123,IL,Marshall,untested,36,,,
+17123,IL,Marshall,untested,36,17123_2026.zip,158,858335f87fbec8acea724322c3e896431e9c883078fa9baa7f5616fb711ad371
 17125,IL,Mason,too little snow,25,,,
 17127,IL,Massac,too little snow,6,,,
 17109,IL,McDonough,too little snow,20,,,
-17111,IL,McHenry,untested,56,,,
-17113,IL,McLean,untested,32,,,
+17111,IL,McHenry,untested,56,17111_2026.zip,163,3a7e8d7ee0e1baf16f5d6454981d83b0fb6caf93dfddf6ade8fd9fd781caa2e9
+17113,IL,McLean,untested,32,17113_2026.zip,324,f42c3fea27511787cbd644b3116e7260b05c8a33cc04abad57c7a5102bee2a53
 17129,IL,Menard,too little snow,22,,,
-17131,IL,Mercer,untested,42,,,
+17131,IL,Mercer,untested,42,17131_2026.zip,181,fd8fda5920f2a10379634d44b7dd823b2fc6320076016b86b13ee36ac8b6a055
 17133,IL,Monroe,too little snow,11,,,
 17135,IL,Montgomery,too little snow,21,,,
 17137,IL,Morgan,too little snow,23,,,
 17139,IL,Moultrie,too little snow,23,,,
-17141,IL,Ogle,untested,51,,,
-17143,IL,Peoria,untested,35,,,
+17141,IL,Ogle,untested,51,17141_2026.zip,273,aba76a6cc75ce42f63c0a351cf1b8b42ffad48dfa36c5445250c1a43233c848a
+17143,IL,Peoria,untested,35,17143_2026.zip,307,86aabafd68c5eb79ae05278e8066ce3bc6312b3904a5f1a7ce341ed4c4b8ad0c
 17145,IL,Perry,too little snow,13,,,
-17147,IL,Piatt,untested,29,,,
+17147,IL,Piatt,untested,29,17147_2026.zip,122,50b56f2506c40aaf30d717620d4b92e3c46b68ae3132d2a1af63d6a069fbf87e
 17149,IL,Pike,too little snow,24,,,
 17151,IL,Pope,too little snow,7,,,
 17153,IL,Pulaski,too little snow,7,,,
-17155,IL,Putnam,untested,39,,,
+17155,IL,Putnam,untested,39,17155_2026.zip,81,cb6b07ec7a6543b4a33bc8a52afbec681693d4b9e524fb60f3c05277b950ed54
 17157,IL,Randolph,too little snow,8,,,
 17159,IL,Richland,too little snow,14,,,
-17161,IL,Rock Island,untested,48,,,
+17161,IL,Rock Island,untested,48,17161_2026.zip,282,629acc95a4fe1d20090823231decaf02d1627f03c9f790875bfa25bcdc519070
 17165,IL,Saline,too little snow,9,,,
 17167,IL,Sangamon,too little snow,24,,,
-17169,IL,Schuyler,untested,27,,,
+17169,IL,Schuyler,untested,27,17169_2026.zip,191,740f2da221033e7d816590436e2b18d947822c444d78cf9d9a582d7c0b717495
 17171,IL,Scott,too little snow,23,,,
 17173,IL,Shelby,too little snow,22,,,
 17163,IL,St. Clair,too little snow,12,,,
-17175,IL,Stark,untested,38,,,
-17177,IL,Stephenson,untested,58,,,
-17179,IL,Tazewell,untested,33,,,
+17175,IL,Stark,untested,38,17175_2026.zip,126,25a186ea216a775854069815b03663af2cd7ffb2d59f1537f6d25146dfb2dde0
+17177,IL,Stephenson,untested,58,17177_2026.zip,204,2308932d6304aa29078764e1958a9fdef687576a0a2da66932962a933a0148e0
+17179,IL,Tazewell,untested,33,17179_2026.zip,293,9537ce66e0bb53ecdb0e0e80235cfd1e18e4a1eb62b90e8a7d4f71308159255e
 17181,IL,Union,too little snow,9,,,
-17183,IL,Vermilion,untested,27,,,
+17183,IL,Vermilion,untested,27,17183_2026.zip,224,ed7a0991b84ddbcb21fde30d3670cf9681a94303e55c66faa1f53b488acee8f0
 17185,IL,Wabash,too little snow,13,,,
-17187,IL,Warren,untested,34,,,
+17187,IL,Warren,untested,34,17187_2026.zip,167,464da462ae4dd7528b5822bf23c0f1f490e58ceb5a3976024dd0e89d3d959759
 17189,IL,Washington,too little snow,14,,,
 17191,IL,Wayne,too little snow,13,,,
 17193,IL,White,too little snow,11,,,
-17195,IL,Whiteside,untested,51,,,
-17197,IL,Will,untested,38,,,
+17195,IL,Whiteside,untested,51,17195_2026.zip,290,ac422f30339736d97ba87772cd49740bd4a015b68647e00b43be5289cc41578f
+17197,IL,Will,untested,38,17197_2026.zip,290,4693b3e490760573b4a0788d06171712e7d2133ebbd76465af13056b394c3b59
 17199,IL,Williamson,too little snow,10,,,
-17201,IL,Winnebago,untested,59,,,
-17203,IL,Woodford,untested,38,,,
-18001,IN,Adams,untested,35,,,
-18003,IN,Allen,untested,37,,,
+17201,IL,Winnebago,untested,59,17201_2026.zip,175,c8691e01adff0f570d9ad09f2c9c6fc62218296d7b8a14c38fb3706eb84a237d
+17203,IL,Woodford,untested,38,17203_2026.zip,204,7dd788add8832b934cbf2c0ee9456275600026d9cb94596dd5fba9656bb54ebd
+18001,IN,Adams,untested,35,18001_2026.zip,96,4857c2ce7bdf37b6d7cc391e5ff8ee907b018f4e4287a511c6be455ca486271c
+18003,IN,Allen,untested,37,18003_2026.zip,180,b475e89c992bcbe8640fd7d73aecc60d4125cd64b5647f6330839fbfffed20d1
 18005,IN,Bartholomew,too little snow,20,,,
-18007,IN,Benton,untested,33,,,
-18009,IN,Blackford,untested,36,,,
+18007,IN,Benton,untested,33,18007_2026.zip,105,467aebdf11f6a85a973a356a091b1f2d39829dc29cab86baaf3648a3fcc4ac4c
+18009,IN,Blackford,untested,36,18009_2026.zip,46,29daf0a2069a6e54deea026ef7fc0cd51b89f88f7fd415c6091ddcce8b554bea
 18011,IN,Boone,untested,27,,,
 18013,IN,Brown,too little snow,23,,,
 18015,IN,Carroll,untested,29,,,
