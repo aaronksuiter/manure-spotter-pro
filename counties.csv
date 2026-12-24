@@ -98,10 +98,10 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19193,IA,Woodbury,untested,56,19193_2026.zip,314,c97c7e500a5cdff04d202a3553ecd04de1bbd65bb9fc2210942473b9e51e9c39
 19195,IA,Worth,untested,83,19195_2026.zip,105,1a514c85d6723eb89f920ef727194ca0179871a4e54917a4e6e2168cffdb7fe8
 19197,IA,Wright,tested,69,19197_2026.zip,147,7dfa3012c97add6ffdeb0b6c2a51f29e1ab689ec57053517f48b7c0f8185e8fc
-17001,IL,Adams,untested,29,,,
+17001,IL,Adams,untested,29,17001_2026.zip,246,40bbbcd4f344aab1117530b41698d231ca5a504720946787c64a82e02a889ddd
 17003,IL,Alexander,too little snow,6,,,
 17005,IL,Bond,too little snow,16,,,
-17007,IL,Boone,untested,58,,,
+17007,IL,Boone,untested,58,17007_2026.zip,79,50994542a94f4ba6684ac016c539650888eabdb0c39ad42ba92a15c1ae7c25f3
 17009,IL,Brown,untested,26,,,
 17011,IL,Bureau,untested,42,,,
 17013,IL,Calhoun,too little snow,18,,,
@@ -411,57 +411,57 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 27067,MN,Kandiyohi,untested,94,27067_2026.zip,258,e8667793273e0ba444d870325db777da56c8eff248ca63437e7b770d99e20898
 27069,MN,Kittson,untested,118,27069_2026.zip,300,8474cfd9f8bb685b51128704267a975c040519883e14d22ad1eb16e424c143ec
 27071,MN,Koochiching,untested,134,,,
-27073,MN,Lac qui Parle,untested,90,,,
+27073,MN,Lac qui Parle,untested,90,27073_2026.zip,228,c01ede8cb8c4cce53a55c432ddfa1597534da4f37976bdcad6cabb1edecae664
 27075,MN,Lake,untested,142,27075_2026.zip,616,b808c640ced909e767f9f10f1169f1f9eb36c29334b413f102350fca5a5c3c1a
-27077,MN,Lake of the Woods,untested,136,,,
-27079,MN,Le Sueur,untested,80,,,
-27081,MN,Lincoln,untested,87,,,
-27083,MN,Lyon,untested,83,,,
-27087,MN,Mahnomen,untested,118,,,
-27089,MN,Marshall,untested,115,,,
-27091,MN,Martin,untested,84,,,
-27085,MN,McLeod,untested,88,,,
-27093,MN,Meeker,untested,91,,,
-27095,MN,Mille Lacs,untested,108,,,
-27097,MN,Morrison,untested,111,,,
-27099,MN,Mower,untested,86,,,
-27101,MN,Murray,untested,88,,,
-27103,MN,Nicollet,untested,79,,,
-27105,MN,Nobles,untested,88,,,
-27107,MN,Norman,untested,112,,,
-27109,MN,Olmsted,untested,88,,,
-27111,MN,Otter Tail,untested,112,,,
-27113,MN,Pennington,untested,119,,,
-27115,MN,Pine,untested,116,,,
-27117,MN,Pipestone,untested,83,,,
-27119,MN,Polk,untested,115,,,
-27121,MN,Pope,untested,99,,,
-27123,MN,Ramsey,untested,84,,,
-27125,MN,Red Lake,untested,120,,,
-27127,MN,Redwood,untested,81,,,
-27129,MN,Renville,untested,79,,,
-27131,MN,Rice,untested,87,,,
-27133,MN,Rock,untested,83,,,
-27135,MN,Roseau,untested,130,,,
-27139,MN,Scott,untested,82,,,
-27141,MN,Sherburne,untested,103,,,
-27143,MN,Sibley,untested,84,,,
+27077,MN,Lake of the Woods,untested,136,27077_2026.zip,647,d40dd04e296a9522036f6e6d106b05fa1dd35bc4250982538703f1aa2486fe3f
+27079,MN,Le Sueur,untested,80,27079_2026.zip,149,fd1366bfe7854cb942c480a7171cececa41097699d9b78dbdcfdaf6ddc8615b8
+27081,MN,Lincoln,untested,87,27081_2026.zip,151,9ff278268bae9e768078e2867175452441525f65dd114414b56d9b52badd8278
+27083,MN,Lyon,untested,83,27083_2026.zip,211,854c6a0e2236ff6673431eea172dd4a9cf08b6074065538a6e127b3145af811c
+27087,MN,Mahnomen,untested,118,27087_2026.zip,188,f0a86b87de8936f86ba5b9c474e8c0a6581937dadf70f49cb66a703e73758ece
+27089,MN,Marshall,untested,115,27089_2026.zip,502,f1d27c76f7551498d970893b018c30d55b3f7ee4eb4950a9eb70894f838fae67
+27091,MN,Martin,untested,84,27091_2026.zip,175,e0b543ce2dec724714b0d7a0240f881528163caecc94a35b9d12cbb1ce5b399d
+27085,MN,McLeod,untested,88,27085_2026.zip,137,4973a89cde9908db6a83ede289e2d042c5df84d5f7e61cf7549554a8f57de8bb
+27093,MN,Meeker,untested,91,27093_2026.zip,179,7b26079e74b0335d3df5c0deb3f99bf73038fd7e3f945a4924fa0326d920097f
+27095,MN,Mille Lacs,untested,108,27095_2026.zip,181,7b4145f71a0cbc540c71bddb8e6aa1a19ae85fcfb30e33918986d0d17782fd2f
+27097,MN,Morrison,untested,111,27097_2026.zip,361,2d55bdb84b96e32cf5f70c5c1a3e756d9f681acba31c80f472e8a5b6830c09a8
+27099,MN,Mower,untested,86,27099_2026.zip,174,9293f9146c9f1fe11b2ec89ab005af35c866c4a784f1a3b61709a03fb3c9c52f
+27101,MN,Murray,untested,88,27101_2026.zip,216,007b7e24f5b1a9b9030fcee7b0177b21ce5c8ea5a820ae3a56a9d1dfb1b5f0ce
+27103,MN,Nicollet,untested,79,27103_2026.zip,163,030e8b61adced1283acaeab83765ad80b8c9aab23d30a3b2a908648ff8dd7003
+27105,MN,Nobles,untested,88,27105_2026.zip,211,db47392d4ec438a5ada35306a62c9c34b7c44160d586f3c772372e852f3789c3
+27107,MN,Norman,untested,112,27107_2026.zip,230,8d6ff294a4d85071e17661243c556dff893c4b1ace22318c3c437ea0c517a4a3
+27109,MN,Olmsted,untested,88,27109_2026.zip,184,1916d1e87c3093f394e964afe6ed7c5d16e67d27f0151b0edf0863181c1a2b91
+27111,MN,Otter Tail,untested,112,27111_2026.zip,709,7e1a762a47a0f7ffe170457331bfc00f919655571e043456fe74b4802be9bde0
+27113,MN,Pennington,untested,119,27113_2026.zip,197,87c42382ad9aa13fe9ac9225ec91693814f1d55d602aeb5c0940fe2b2ac39bcb
+27115,MN,Pine,untested,116,27115_2026.zip,392,56beea91b6676d5a5dc48bb863797007c28490b6490df4e632c6812bb8731520
+27117,MN,Pipestone,untested,83,27117_2026.zip,125,9006f7ab3b4b516acd0fd7d7dfc32387a0c5c57b5065c4c7461785fbac7c73b2
+27119,MN,Polk,untested,115,27119_2026.zip,613,acd3ab3d00f6fe594a9c53b687d0042b65ec0289d4b096912ee3236a2a957865
+27121,MN,Pope,untested,99,27121_2026.zip,247,7606132ea6c83e2ce77cd10326e74d57a3eb2efcfcb764505a2dbead625328dc
+27123,MN,Ramsey,untested,84,27123_2026.zip,56,b7d4a5d744f771edec609f9d968e3966f47deda8e5f00ffc54df21c0c7bcc3f0
+27125,MN,Red Lake,untested,120,27125_2026.zip,136,73538e5373f73291013740a7ee298ccdbae58839c5fcd7a7d444379049e8c466
+27127,MN,Redwood,untested,81,27127_2026.zip,330,16f55e21bb970f64a15ee2176f822946e87cedda58895b74c33abdf67466c3d9
+27129,MN,Renville,untested,79,27129_2026.zip,341,4dd59ea8497e900881a4c0a829ab70a70e115ecfd7f5a62079a9b0bdf54e1f6f
+27131,MN,Rice,untested,87,27131_2026.zip,148,572798ea8e02374396e8504c78890be9d1cd06d949fc3fe6c135763e32ded4d5
+27133,MN,Rock,untested,83,27133_2026.zip,128,d93b72c0df99bfc629a3c003ec39b702658dc17c4b8e5c8c6d7799d418a147ac
+27135,MN,Roseau,untested,130,27135_2026.zip,590,ebcd6c31e921bb1dc22c640d807d697397f4ebe60e2244cb3365e00b8e524ace
+27139,MN,Scott,untested,82,27139_2026.zip,132,34080646b7fa20862bc92dd977db258988d8cb10cf082b0c7719360a710a0d1d
+27141,MN,Sherburne,untested,103,27141_2026.zip,151,c1be079c051b3c0399b2a97a5cc623e3e1d8806c9c7240226ce77717aa82180e
+27143,MN,Sibley,untested,84,27143_2026.zip,180,1bad17c146e6fe08326677f4a906360f805d9b193862a218fe6fa482c7817fb6
 27137,MN,St. Louis,untested,136,,,
 27145,MN,Stearns,untested,102,27145_2026.zip,409,93bca4df951fe6f2e7a52f7dde7b075e9fd24383830062655bdb15538b062af9
-27147,MN,Steele,untested,88,,,
-27149,MN,Stevens,untested,99,,,
-27151,MN,Swift,untested,97,,,
-27153,MN,Todd,untested,110,,,
-27155,MN,Traverse,untested,98,,,
-27157,MN,Wabasha,untested,90,,,
-27159,MN,Wadena,untested,117,,,
-27161,MN,Waseca,untested,87,,,
-27163,MN,Washington,untested,93,,,
-27165,MN,Watonwan,untested,83,,,
-27167,MN,Wilkin,untested,102,,,
-27169,MN,Winona,untested,85,,,
-27171,MN,Wright,untested,97,,,
-27173,MN,Yellow Medicine,untested,86,,,
+27147,MN,Steele,untested,88,27147_2026.zip,114,526ccf36f9757291d7fefc9542310471bb4b802265b942143c70b3540ce80c2b
+27149,MN,Stevens,untested,99,27149_2026.zip,153,e3d7489175d05c8bbc5ab7f46ff87fdc85d0e9079b31cfd348b93f46516bb4e9
+27151,MN,Swift,untested,97,27151_2026.zip,246,8f9c6d8289fbb5da29415eed3bc37c7ea5d549866b844b98390e01ea713b1bca
+27153,MN,Todd,untested,110,27153_2026.zip,295,a26ab5c76c9d73591de7e354960b11bf58f2b4a170d1c36d772e58659e0d9546
+27155,MN,Traverse,untested,98,27155_2026.zip,181,18d6a2e51081d7c57d149594980c9df7fc929e6900b6a425cf3695b976db3c1d
+27157,MN,Wabasha,untested,90,27157_2026.zip,195,c9d34e010602f461243acaddcff5c77d16983ad01391cf1975d78edec5fef7f7
+27159,MN,Wadena,untested,117,27159_2026.zip,192,7a918536be0b0f8d8d4b983d60d695ea17ad9127837bce80c61fc9238008303f
+27161,MN,Waseca,untested,87,27161_2026.zip,113,176ff9a46a5e8e706c485d0f6fbbec0bdd95f0a32324746546b18acc9ccfce28
+27163,MN,Washington,untested,93,27163_2026.zip,144,6f82f7398220b3099f9c2eaf38a0ed927adca5d42f9013e1c13c7f09243efc1a
+27165,MN,Watonwan,untested,83,27165_2026.zip,105,b07b75bdb2ef7c14ba5a635783d2b9de17f129763e205fd4be7b34dcf826b726
+27167,MN,Wilkin,untested,102,27167_2026.zip,223,786f64d0bf64f896cd5171aede3d69d258c47151b2fbadc0af8d67bb3b185939
+27169,MN,Winona,untested,85,27169_2026.zip,204,b6489f8772530c4108c26231bceb6fb7157aee956a849d58f33a6249fe4ed120
+27171,MN,Wright,untested,97,27171_2026.zip,229,ab43cb2b828207d63f98a4c93b983104bc2473047d7200d076d260c2acfecadf
+27173,MN,Yellow Medicine,untested,86,27173_2026.zip,320,fdffecf2f627a0a449a606bc379dc652e61d44cbc6686162fa165da5f522435a
 38001,ND,Adams,untested,79,,,
 38003,ND,Barnes,untested,111,,,
 38005,ND,Benson,untested,122,,,
