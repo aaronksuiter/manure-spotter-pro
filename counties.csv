@@ -1,22 +1,22 @@
 fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
-19001,IA,Adair,untested,52,,,
-19003,IA,Adams,untested,44,,,
+19001,IA,Adair,untested,52,19001_2026.zip,154,6cfe4f23c18370385ba7f5fb469f68361017befe28cc6420bb6220947f1369cb
+19003,IA,Adams,untested,44,19003_2026.zip,117,ab077bec5547e402305618ed9393138f5cb7da142054c0d6084b2193b24a1ef1
 19005,IA,Allamakee,tested,77,19005_2026.zip,202,d05852341ef30caf2806f5af04a6120b870725e9dc376f4127dbdb70fea901a4
-19007,IA,Appanoose,untested,40,,,
-19009,IA,Audubon,untested,56,,,
-19011,IA,Benton,untested,57,,,
-19013,IA,Black Hawk,untested,64,,,
-19015,IA,Boone,untested,60,,,
-19017,IA,Bremer,untested,69,,,
-19019,IA,Buchanan,untested,64,,,
+19007,IA,Appanoose,untested,40,19007_2026.zip,132,bf03a3e01144ac6a138c0fa80dc32c75ef0f3eb1ccdbba2e4608e55e44bcbc68
+19009,IA,Audubon,untested,56,19009_2026.zip,134,e85d4ebbcd51e4148fd662524771e2ed737ed7ed5eba39815cb9caedf05a9da2
+19011,IA,Benton,untested,57,19011_2026.zip,178,3d38fc335772a008465cf7eddc11ce30df0695083a0431aafbd5e2ac98ebf64c
+19013,IA,Black Hawk,untested,64,19013_2026.zip,150,3116cb9176023c0f48d64caf12037e537b1f469c5596d5588cd51fd732906cda
+19015,IA,Boone,untested,60,19015_2026.zip,141,cf7685e4b901ff92537030e36ef812f55575a6003b7c4c2adefbbb207c183eb3
+19017,IA,Bremer,untested,69,19017_2026.zip,109,810e021a8a152f6a05cecd9e8744a6bb6f69aa4d559942c59a40c01b37fb3e80
+19019,IA,Buchanan,untested,64,19019_2026.zip,153,08166efb4e1e32d00768e08e16af8d83f6be59739f69137498e1fb381d2c71e2
 19021,IA,Buena Vista,tested,70,19021_2026.zip,175,4209354ff92a6a2a33ba48bff096dc62d6070cebeff114b0174534f26ce11d9f
-19023,IA,Butler,untested,65,,,
-19025,IA,Calhoun,untested,72,,,
-19027,IA,Carroll,untested,62,,,
-19029,IA,Cass,untested,47,,,
-19031,IA,Cedar,untested,51,,,
-19033,IA,Cerro Gordo,untested,79,,,
-19035,IA,Cherokee,untested,66,,,
+19023,IA,Butler,untested,65,19023_2026.zip,140,bc383faa4b8d0a1768b44b0e1642d7bd6705d93c9c168c975cb6cf75eb188154
+19025,IA,Calhoun,untested,72,19025_2026.zip,161,c028803ab539cfbe4180563b45f6adf92f6df373e1eeef1cc6e49fd4d0801c8f
+19027,IA,Carroll,untested,62,19027_2026.zip,150,18e8eebdd06bf864594d74f022441aa3e5dfb9783cc1c848be648161baaee146
+19029,IA,Cass,untested,47,19029_2026.zip,155,78d539038082b6f0451da0631ac8d6a862e4d4857bff6dabedea6bc220c7fa45
+19031,IA,Cedar,untested,51,19031_2026.zip,156,54cc455af4ae3fba1ced33a4b0c4a88e8cabce93cbc276f087c8ad5cb0e64f57
+19033,IA,Cerro Gordo,untested,79,19033_2026.zip,141,9fe2acc9eb5560fa25ea19c6b60e61687f02c87c242a2bdcae54eaebbdb2ea16
+19035,IA,Cherokee,untested,66,19035_2026.zip,179,d8a694e5f62bdb02aa9eb23d94ee878d25e1e316b41bce564896429acd177bd2
 19037,IA,Chickasaw,untested,71,,,
 19039,IA,Clarke,untested,47,,,
 19041,IA,Clay,untested,78,,,
@@ -333,48 +333,48 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 26077,MI,Kalamazoo,untested,59,26077_2026.zip,161,0e7bc63341140ab0a53c0441e55c330a47e4ab694003329d5ba54061b76d46a1
 26079,MI,Kalkaska,untested,118,26079_2026.zip,153,7c3147f5b5845d73c8f3cda192ae34df8e138f243710de4814a93c469255e6eb
 26081,MI,Kent,untested,72,26081_2026.zip,241,b79c24285e28534f4127c4113f90a6270f67df4e48901bc50c9c7cf90ea79e91
-26083,MI,Keweenaw,untested,145,,,
+26083,MI,Keweenaw,untested,145,26083_2026.zip,286,ff415fe58ea4e2a84551b9549fa39eb92cb36eb954e576f998b85138776f63cc
 26085,MI,Lake,untested,99,26085_2026.zip,147,1091ef59dd188aa460284370015fc202a546aa38775a67b3901db0b04b3ab444
-26087,MI,Lapeer,untested,60,,,
-26089,MI,Leelanau,untested,110,,,
+26087,MI,Lapeer,untested,60,26087_2026.zip,229,4e1c81ee14206022f5069192b596217c4b7e84c3cc608b8118b19f9aed113bae
+26089,MI,Leelanau,untested,110,26089_2026.zip,183,7dcd44ec0291bf9126ab586bc57bd780638d131e6ae7a7b99b237ce93abf0e8e
 26091,MI,Lenawee,tested,48,26091_2026.zip,311,495fa466dcdf64710f354c5198f61d79f6d9c00ea25ed644b7ed5b81391d5e16
-26093,MI,Livingston,untested,62,,,
-26095,MI,Luce,untested,132,,,
-26097,MI,Mackinac,untested,122,,,
-26099,MI,Macomb,untested,53,,,
-26101,MI,Manistee,untested,105,,,
-26103,MI,Marquette,untested,144,,,
-26105,MI,Mason,untested,97,,,
-26107,MI,Mecosta,untested,87,,,
-26109,MI,Menominee,untested,102,,,
+26093,MI,Livingston,untested,62,26093_2026.zip,180,677ca20b8f83d8727e1b6b9cc25b5957adf2c48d0929b32d6511f0f1f5963cc2
+26095,MI,Luce,untested,132,26095_2026.zip,244,1f3bab3f83711bee30ddc4cdc166a57561f9684c0d36d1dd4a3c80eef5cca802
+26097,MI,Mackinac,untested,122,26097_2026.zip,406,cb4a603627a2e7b2d813cca56871461649f354ce278e172166db18847dcf4dc4
+26099,MI,Macomb,untested,53,26099_2026.zip,144,01ef656c694fdbc1f41876ec3f1c58c30c194c5a808bb55e66b4459ef76c932b
+26101,MI,Manistee,untested,105,26101_2026.zip,158,eacc727806dc7d9c14fcfd3ebcaba6fa017c81a4c762c28b6b63bafcfc2df104
+26103,MI,Marquette,untested,144,26103_2026.zip,536,e9abee01dddf2c4330292e30dfe4bdb2add96b5142935894356a9881e33823ab
+26105,MI,Mason,untested,97,26105_2026.zip,138,1f51f05fd09b6f6cd9a9a8daef09c0fe9b229b68a41908d74863c5b55be82fd7
+26107,MI,Mecosta,untested,87,26107_2026.zip,158,2008acda0b6c7f9483fd34508526e72ebe1c6e4a1a119d9c9d44581b316345ac
+26109,MI,Menominee,untested,102,26109_2026.zip,361,2e1e672f5b78a983e9f80e06e4845eaf374bf93d14c5fa9ad4c30a6b12c930ca
 26111,MI,Midland,tested,77,26111_2026.zip,149,954d49d1097a1fa328cb9b3ecb574e5e738ed6d9da146576bd7eda027137aa41
-26113,MI,Missaukee,untested,109,,,
+26113,MI,Missaukee,untested,109,26113_2026.zip,155,53d4df61f2d2c849582f4745c9e0bc2a4f80c5595849e100ac4850bd90830b80
 26115,MI,Monroe,tested,52,26115_2026.zip,236,44ff8bec8e93993bb3adbe49024c4f2a725c3b765c371fd93438959d04af4e7a
-26117,MI,Montcalm,untested,74,,,
-26119,MI,Montmorency,untested,115,,,
-26121,MI,Muskegon,untested,80,,,
-26123,MI,Newaygo,untested,86,,,
-26125,MI,Oakland,untested,61,,,
-26127,MI,Oceana,untested,87,,,
-26129,MI,Ogemaw,untested,100,,,
-26131,MI,Ontonagon,untested,151,,,
-26133,MI,Osceola,untested,101,,,
-26135,MI,Oscoda,untested,110,,,
-26137,MI,Otsego,untested,120,,,
-26139,MI,Ottawa,untested,74,,,
-26141,MI,Presque Isle,untested,113,,,
-26143,MI,Roscommon,untested,106,,,
+26117,MI,Montcalm,untested,74,26117_2026.zip,212,a07bf51eff9268bed660e6460c93b7bd7f4e17768e1a044c4decf3678725128f
+26119,MI,Montmorency,untested,115,26119_2026.zip,151,ed9fd352b04579987c0bf7e24a30392bd3deb2229cc18d7bf1048c0cc3da9ed7
+26121,MI,Muskegon,untested,80,26121_2026.zip,170,a1f83119578c6ea006f462c3dbd065b7b0463b714b7a1a0f48949f820075d3c1
+26123,MI,Newaygo,untested,86,26123_2026.zip,219,a3968f0092f5bb227b57c5422b8674d71f5a9d7374866e91bfb54214fe58ea4f
+26125,MI,Oakland,untested,61,26125_2026.zip,289,0aea27e629312e76973b71f829c3350a6c0785cef998e9f8ba646e7ef6edf8b2
+26127,MI,Oceana,untested,87,26127_2026.zip,144,e6adbbf83f5b68f166d9ebe2117423588926e0b8b9b4b220aa85dce0520aae37
+26129,MI,Ogemaw,untested,100,26129_2026.zip,154,179233e71275b3f1f40a93dc53f5d3c47a35b731414b3f105ccb72a9b649a002
+26131,MI,Ontonagon,untested,151,26131_2026.zip,539,8575303c632334861b0b38860bb6dd209c72bd0388e05ddce67674b8f2f86992
+26133,MI,Osceola,untested,101,26133_2026.zip,157,5c484ce796e5eecf5a2780b3f648abad7c7fde32de0be74e7514b3699a99c343
+26135,MI,Oscoda,untested,110,26135_2026.zip,155,d3a9d5a46aa0b9dddfd27cbf24b432e4d32336dc69fc3ee14bd533c1f098adb3
+26137,MI,Otsego,untested,120,26137_2026.zip,150,54fb37a6d07c22d8d45745d0483f02e81bb640f6abea734757fd07fa82208b4e
+26139,MI,Ottawa,untested,74,26139_2026.zip,184,62bc251947698fd44c75745c994bfd80bedf9f5158fa1934073352a38fda66a4
+26141,MI,Presque Isle,untested,113,26141_2026.zip,213,4e48fdfe8206ca9239430cbbdf6bdccbfc552d909ebf16127ea6380861022ad4
+26143,MI,Roscommon,untested,106,26143_2026.zip,150,112f43add3f627281d5e59503ddcb0d5ae9d622c6304f52e966eaa885f4f62f3
 26145,MI,Saginaw,tested,66,26145_2026.zip,250,f0863359d45d8b39ce0d0870e2760e911335c40bf9113e7430445334e02e99c8
 26151,MI,Sanilac,tested,63,26151_2026.zip,260,7ea97c1757e1c19cc424f7e5fa835ee026e5a09a223fc6873b9c1d48b2367ffd
-26153,MI,Schoolcraft,untested,129,,,
-26155,MI,Shiawassee,untested,66,,,
-26147,MI,St. Clair,untested,56,,,
-26149,MI,St. Joseph,untested,56,,,
+26153,MI,Schoolcraft,untested,129,26153_2026.zip,365,2e48dc6ea85151d7af4e0a36b6b91647f98c8429a01f99217f1b04f76ee4d29b
+26155,MI,Shiawassee,untested,66,26155_2026.zip,154,00f6061be4871138781fa1b65108d94507e12ea70cf1baa30f52b4c1b557ba61
+26147,MI,St. Clair,untested,56,26147_2026.zip,239,1afa542db693efc5f144740a4bfa60a5b56757b975b01e831cbe2aad779460bf
+26149,MI,St. Joseph,untested,56,26149_2026.zip,145,5f186918b52aea64f203c94c1556a01023f9f163b3c523b21700818657cab61d
 26157,MI,Tuscola,tested,64,26157_2026.zip,292,0a85921b66d94ae327896f2dcc8e15a6e4c87d9e3e314eee3be198b641ba5322
-26159,MI,Van Buren,untested,56,,,
+26159,MI,Van Buren,untested,56,26159_2026.zip,181,631dc2882760e123524dab34e4515591883a1e3b2da21088b463abd18316fdde
 26161,MI,Washtenaw,tested,58,26161_2026.zip,274,24d68d9c936c697696adcc9519b17f7a51bc1517cb7eaf6848ba0ad01f1787e3
-26163,MI,Wayne,untested,52,,,
-26165,MI,Wexford,untested,109,,,
+26163,MI,Wayne,untested,52,26163_2026.zip,259,5f7613a9ea7c2c7ea6942f3baf56600cc8bdfe0ab48f76c1193a38bf898781b7
+26165,MI,Wexford,untested,109,26165_2026.zip,154,7647debd4590fc8aa2df791b83aa3019a69b6c55ec70a26b6725e583a0aad8d3
 27001,MN,Aitkin,untested,122,,,
 27003,MN,Anoka,untested,104,,,
 27005,MN,Becker,untested,115,,,
