@@ -1,7 +1,7 @@
 fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19001,IA,Adair,untested,52,,,
 19003,IA,Adams,untested,44,,,
-19005,IA,Allamakee,tested,77,,,
+19005,IA,Allamakee,tested,77,19005_2026.zip,202,d05852341ef30caf2806f5af04a6120b870725e9dc376f4127dbdb70fea901a4
 19007,IA,Appanoose,untested,40,,,
 19009,IA,Audubon,untested,56,,,
 19011,IA,Benton,untested,57,,,
@@ -9,7 +9,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19015,IA,Boone,untested,60,,,
 19017,IA,Bremer,untested,69,,,
 19019,IA,Buchanan,untested,64,,,
-19021,IA,Buena Vista,tested,70,,,
+19021,IA,Buena Vista,tested,70,19021_2026.zip,175,4209354ff92a6a2a33ba48bff096dc62d6070cebeff114b0174534f26ce11d9f
 19023,IA,Butler,untested,65,,,
 19025,IA,Calhoun,untested,72,,,
 19027,IA,Carroll,untested,62,,,
@@ -20,7 +20,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19037,IA,Chickasaw,untested,71,,,
 19039,IA,Clarke,untested,47,,,
 19041,IA,Clay,untested,78,,,
-19043,IA,Clayton,tested,69,,,
+19043,IA,Clayton,tested,69,19043_2026.zip,250,2091f3be94b702bfc5db1f4ed167705406dada18e47b3d79e246acca7e8ee1d2
 19045,IA,Clinton,untested,56,,,
 19047,IA,Crawford,untested,56,,,
 19049,IA,Dallas,untested,56,,,
@@ -33,7 +33,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19063,IA,Emmet,untested,81,,,
 19065,IA,Fayette,untested,79,,,
 19067,IA,Floyd,untested,77,,,
-19069,IA,Franklin,tested,67,,,
+19069,IA,Franklin,tested,67,19069_2026.zip,145,8f60f1e986512a22319d748596008809bb82e2a39ef074697d3882b771e603f0
 19071,IA,Fremont,untested,40,,,
 19073,IA,Greene,untested,62,,,
 19075,IA,Grundy,untested,67,,,
@@ -347,9 +347,9 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 26105,MI,Mason,untested,97,,,
 26107,MI,Mecosta,untested,87,,,
 26109,MI,Menominee,untested,102,,,
-26111,MI,Midland,tested,77,,,
+26111,MI,Midland,tested,77,26111_2026.zip,149,954d49d1097a1fa328cb9b3ecb574e5e738ed6d9da146576bd7eda027137aa41
 26113,MI,Missaukee,untested,109,,,
-26115,MI,Monroe,tested,52,,,
+26115,MI,Monroe,tested,52,26115_2026.zip,236,44ff8bec8e93993bb3adbe49024c4f2a725c3b765c371fd93438959d04af4e7a
 26117,MI,Montcalm,untested,74,,,
 26119,MI,Montmorency,untested,115,,,
 26121,MI,Muskegon,untested,80,,,
@@ -364,15 +364,15 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 26139,MI,Ottawa,untested,74,,,
 26141,MI,Presque Isle,untested,113,,,
 26143,MI,Roscommon,untested,106,,,
-26145,MI,Saginaw,tested,66,,,
-26151,MI,Sanilac,tested,63,,,
+26145,MI,Saginaw,tested,66,26145_2026.zip,250,f0863359d45d8b39ce0d0870e2760e911335c40bf9113e7430445334e02e99c8
+26151,MI,Sanilac,tested,63,26151_2026.zip,260,7ea97c1757e1c19cc424f7e5fa835ee026e5a09a223fc6873b9c1d48b2367ffd
 26153,MI,Schoolcraft,untested,129,,,
 26155,MI,Shiawassee,untested,66,,,
 26147,MI,St. Clair,untested,56,,,
 26149,MI,St. Joseph,untested,56,,,
-26157,MI,Tuscola,tested,64,,,
+26157,MI,Tuscola,tested,64,26157_2026.zip,292,0a85921b66d94ae327896f2dcc8e15a6e4c87d9e3e314eee3be198b641ba5322
 26159,MI,Van Buren,untested,56,,,
-26161,MI,Washtenaw,tested,58,,,
+26161,MI,Washtenaw,tested,58,26161_2026.zip,274,24d68d9c936c697696adcc9519b17f7a51bc1517cb7eaf6848ba0ad01f1787e3
 26163,MI,Wayne,untested,52,,,
 26165,MI,Wexford,untested,109,,,
 27001,MN,Aitkin,untested,122,,,
