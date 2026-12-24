@@ -412,7 +412,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 27069,MN,Kittson,untested,118,,,
 27071,MN,Koochiching,untested,134,,,
 27073,MN,Lac qui Parle,untested,90,,,
-27075,MN,Lake,untested,142,,,
+27075,MN,Lake,untested,142,27075_2026.zip,616,b808c640ced909e767f9f10f1169f1f9eb36c29334b413f102350fca5a5c3c1a
 27077,MN,Lake of the Woods,untested,136,,,
 27079,MN,Le Sueur,untested,80,,,
 27081,MN,Lincoln,untested,87,,,
@@ -931,7 +931,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55075,WI,Marinette,untested,114,,,
 55077,WI,Marquette,untested,82,,,
 55078,WI,Menominee,untested,105,,,
-55079,WI,Milwaukee,untested,60,,,
+55079,WI,Milwaukee,untested,60,55079_2026.zip,77,3753dc71eb6743cca01905dd04605c24b8fb2ed4b4eeee642d70a7b96eb23a86
 55081,WI,Monroe,untested,82,,,
 55083,WI,Oconto,untested,101,,,
 55085,WI,Oneida,untested,127,,,
