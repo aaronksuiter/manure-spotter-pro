@@ -97,7 +97,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19191,IA,Winneshiek,untested,77,,,
 19193,IA,Woodbury,untested,56,,,
 19195,IA,Worth,untested,83,,,
-19197,IA,Wright,tested,69,,,
+19197,IA,Wright,tested,69,19197_2026.zip,147,7dfa3012c97add6ffdeb0b6c2a51f29e1ab689ec57053517f48b7c0f8185e8fc
 17001,IL,Adams,untested,29,,,
 17003,IL,Alexander,too little snow,6,,,
 17005,IL,Bond,too little snow,16,,,
@@ -671,11 +671,11 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 36121,NY,Wyoming,untested,80,,,
 36123,NY,Yates,untested,73,,,
 39001,OH,Adams,too little snow,17,,,
-39003,OH,Allen,tested,27,,,
+39003,OH,Allen,tested,27,39003_2026.zip,179,76c63f4672cf4c3603ad3540e089e969ef278ceb39ed989380d21b9619c7f442
 39005,OH,Ashland,untested,44,,,
 39007,OH,Ashtabula,untested,67,,,
 39009,OH,Athens,too little snow,20,,,
-39011,OH,Auglaize,tested,26,,,
+39011,OH,Auglaize,tested,26,39011_2026.zip,215,da9bd4852ca9514ab9215f73a024f59e88df3361b8438203e420f3eace06b01b
 39013,OH,Belmont,untested,26,,,
 39015,OH,Brown,too little snow,20,,,
 39017,OH,Butler,too little snow,20,,,
@@ -689,22 +689,22 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39033,OH,Crawford,untested,42,,,
 39035,OH,Cuyahoga,untested,54,,,
 39037,OH,Darke,too little snow,24,,,
-39039,OH,Defiance,tested,39,,,
+39039,OH,Defiance,tested,39,39039_2026.zip,176,af8c5e359747dd393bf8a2d2be8ae426e349c9c3b14d9a812a3033a8dd461eda
 39041,OH,Delaware,untested,33,,,
 39043,OH,Erie,untested,45,,,
 39045,OH,Fairfield,too little snow,24,,,
 39047,OH,Fayette,too little snow,24,,,
 39049,OH,Franklin,untested,28,,,
-39051,OH,Fulton,tested,42,,,
+39051,OH,Fulton,tested,42,39051_2026.zip,171,979200fcd3d03c9f7106778969c9ae9d7f0d653eed3fddb7cd59e13051f59bcc
 39053,OH,Gallia,too little snow,17,,,
 39055,OH,Geauga,untested,72,,,
 39057,OH,Greene,too little snow,24,,,
 39059,OH,Guernsey,untested,25,,,
 39061,OH,Hamilton,too little snow,22,,,
-39063,OH,Hancock,tested,35,,,
-39065,OH,Hardin,tested,33,,,
+39063,OH,Hancock,tested,35,39063_2026.zip,218,737b3b5ff35784556379135d75ab5b85d749ec07f9bc9dc523b9f2859f44785f
+39065,OH,Hardin,tested,33,39065_2026.zip,193,c54a6fc8fa23cc6f1b279b5644b8acbeb9b752b2bd90cade8c9cd7228878f0bd
 39067,OH,Harrison,untested,32,,,
-39069,OH,Henry,tested,36,,,
+39069,OH,Henry,tested,36,39069_2026.zip,177,cdc1a9224a0f951f28ecdcc505d40a7c96460b52abdc39a697453773233c78db
 39071,OH,Highland,too little snow,21,,,
 39073,OH,Hocking,too little snow,21,,,
 39075,OH,Holmes,untested,33,,,
@@ -717,13 +717,13 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 39089,OH,Licking,untested,28,,,
 39091,OH,Logan,untested,29,,,
 39093,OH,Lorain,untested,49,,,
-39095,OH,Lucas,tested,41,,,
+39095,OH,Lucas,tested,41,39095_2026.zip,219,b49fbeb265da2d9449faa5b21f5fa5f8c371aacdd3e9b184f87a514e179e7222
 39097,OH,Madison,untested,29,,,
 39099,OH,Mahoning,untested,47,,,
 39101,OH,Marion,untested,41,,,
 39103,OH,Medina,untested,51,,,
 39105,OH,Meigs,too little snow,21,,,
-39107,OH,Mercer,tested,31,,,
+39107,OH,Mercer,tested,31,39107_2026.zip,153,8e0faf620be1e1340876c99cacd98f0954924d9ca0ca7245462daa3616840b6f
 39109,OH,Miami,too little snow,22,,,
 39111,OH,Monroe,too little snow,24,,,
 39113,OH,Montgomery,too little snow,22,,,
