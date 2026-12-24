@@ -935,7 +935,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 55081,WI,Monroe,untested,82,,,
 55083,WI,Oconto,untested,101,,,
 55085,WI,Oneida,untested,127,,,
-55087,WI,Outagamie,tested,89,,,
+55087,WI,Outagamie,tested,89,55087_2026.zip,179,38ee2a0865208a6fa4e83c97ccb7e07350c9ba9087320b0c605119ebf5edf972
 55089,WI,Ozaukee,untested,64,,,
 55091,WI,Pepin,tested,87,55091_2026.zip,127,207beec1481db5ed0d132536045d435504c689a9618f95347fb05e517051a088
 55093,WI,Pierce,tested,86,55093_2026.zip,175,a4343c65d6f6a659465008b7d586809bef3072244a915f69f81e3bd0c958bffd
