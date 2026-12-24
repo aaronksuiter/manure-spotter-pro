@@ -38,9 +38,9 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19073,IA,Greene,untested,62,,,
 19075,IA,Grundy,untested,67,,,
 19077,IA,Guthrie,untested,59,,,
-19079,IA,Hamilton,tested,65,,,
-19081,IA,Hancock,tested,78,,,
-19083,IA,Hardin,tested,64,,,
+19079,IA,Hamilton,tested,65,19079_2026.zip,152,5bc46e49338b22231158a9a3f6c0b7cc914d8c27e4d0487e5a74ab39f84ac289
+19081,IA,Hancock,tested,78,19081_2026.zip,142,343047ac0683c39e03d8529c7428f8ca95c5fc90f166769a12886dcd4f8cd336
+19083,IA,Hardin,tested,64,19083_2026.zip,153,ecc2f7f8661f07dab0ca2243e0eddda3ef0b244483d603d20dc7623ce2306295
 19085,IA,Harrison,untested,54,,,
 19087,IA,Henry,untested,40,,,
 19089,IA,Howard,untested,80,,,
@@ -58,7 +58,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19113,IA,Linn,untested,56,,,
 19115,IA,Louisa,untested,45,,,
 19117,IA,Lucas,untested,44,,,
-19119,IA,Lyon,tested,82,,,
+19119,IA,Lyon,tested,82,19119_2026.zip,165,5d99e9c90782d52d9f77aad85fb1e012f3f0d2897a024e91b7643f07009f5385
 19121,IA,Madison,untested,54,,,
 19123,IA,Mahaska,untested,48,,,
 19125,IA,Marion,untested,49,,,
@@ -69,11 +69,11 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19135,IA,Monroe,untested,42,,,
 19137,IA,Montgomery,untested,43,,,
 19139,IA,Muscatine,untested,46,,,
-19141,IA,O'Brien,tested,82,,,
-19143,IA,Osceola,tested,85,,,
+19141,IA,O'Brien,tested,82,19141_2026.zip,177,fed03f30680df8011e849530e69281a71f694508b623ea14b06f628264c2bf85
+19143,IA,Osceola,tested,85,19143_2026.zip,124,27af88684e0cc6680e837775f23cb1e613b6a51d2430fac3d9877097f5cc3212
 19145,IA,Page,untested,41,,,
-19147,IA,Palo Alto,tested,78,,,
-19149,IA,Plymouth,tested,63,,,
+19147,IA,Palo Alto,tested,78,19147_2026.zip,144,c5ac7ee907fb1740032d80e2db1be4eed9a02545dd7758cb5c2cb0fdbc73656b
+19149,IA,Plymouth,tested,63,19149_2026.zip,245,a9550ae0e434d989a34a9c4a0d23b45173449e655865743c27be07fb9eaad772
 19151,IA,Pocahontas,untested,72,,,
 19153,IA,Polk,untested,54,,,
 19155,IA,Pottawattamie,untested,45,,,
@@ -82,7 +82,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19161,IA,Sac,untested,64,,,
 19163,IA,Scott,untested,50,,,
 19165,IA,Shelby,untested,52,,,
-19167,IA,Sioux,tested,72,,,
+19167,IA,Sioux,tested,72,19167_2026.zip,221,b1e0b22a304edc77c1a60d178357f966f1622e683c06558427e5e2a020226913
 19169,IA,Story,untested,59,,,
 19171,IA,Tama,untested,59,,,
 19173,IA,Taylor,untested,39,,,
@@ -90,7 +90,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 19177,IA,Van Buren,untested,38,,,
 19179,IA,Wapello,untested,40,,,
 19181,IA,Warren,untested,50,,,
-19183,IA,Washington,tested,43,,,
+19183,IA,Washington,tested,43,19183_2026.zip,155,ff00513c8ac171425fa950587061f06034d952073ef7220409b0c652ccf5da16
 19185,IA,Wayne,untested,41,,,
 19187,IA,Webster,untested,65,,,
 19189,IA,Winnebago,untested,83,,,
