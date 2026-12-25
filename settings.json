@@ -9,5 +9,43 @@
   "2027-03-30"
  ],
  "setup_files": "https://github.com/aaronksuiter/manure-spotter-pro/releases/download/setup-2026/",
- "notice": ""
+ "notice": "",
+ "past": [
+  {
+   "winter": [
+    "2025-11-15",
+    "2026-03-30"
+   ],
+   "fall": [
+    "2025-10-15",
+    "2026-01-30"
+   ],
+   "setup_files": "https://github.com/aaronksuiter/manure-spotter-pro/releases/download/setup-2025/",
+   "list": "files_2025.csv"
+  },
+  {
+   "winter": [
+    "2024-11-15",
+    "2025-03-30"
+   ],
+   "fall": [
+    "2024-10-15",
+    "2025-01-30"
+   ],
+   "setup_files": "",
+   "list": ""
+  },
+  {
+   "winter": [
+    "2023-11-15",
+    "2024-03-30"
+   ],
+   "fall": [
+    "2023-10-15",
+    "2024-01-30"
+   ],
+   "setup_files": "",
+   "list": ""
+  }
+ ]
 }
