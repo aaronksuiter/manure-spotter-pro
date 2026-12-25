@@ -804,7 +804,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 42087,PA,Mifflin,untested,36,,,
 42089,PA,Monroe,untested,48,,,
 42091,PA,Montgomery,too little snow,22,,,
-42093,PA,Montour,untested,44,,,
+42093,PA,Montour,untested,44,42093_2026.zip,69,769ffb7472c823412c9a961a4bbffeb98304def74312042d89192c44cdcb1df2
 42095,PA,Northampton,untested,38,,,
 42097,PA,Northumberland,untested,41,,,
 42099,PA,Perry,untested,31,,,
