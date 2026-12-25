@@ -657,7 +657,7 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 36095,NY,Schoharie,untested,76,36095_2026.zip,215,d2094a179b6d866046320cf8e3bb180c77223a4c16f006960722edf023b69847
 36097,NY,Schuyler,untested,65,36097_2026.zip,130,73a1ba838b72eefb439e85b452d65b4a9aa94dfd90d4cdd60aee969892f8e535
 36099,NY,Seneca,untested,80,36099_2026.zip,142,6c75c83d60a0a0bea3602a352102a6253dd5e91980d7ff40be997bc7f029e6a3
-36089,NY,St. Lawrence,untested,96,,,
+36089,NY,St. Lawrence,untested,96,36089_2026.zip,812,4f4cd02611b955e5f5652e5afb35455877c619fd226e0d17808b3fb391cf5356
 36101,NY,Steuben,untested,67,36101_2026.zip,493,9d89625f2fce9230d543d536227abdd8df3a25ad16ec6fb0321292dde3301534
 36103,NY,Suffolk,untested,29,36103_2026.zip,487,67d3e5da2fb72f826255d041f9acce9d00daafc29b4d59fc54db872fac1380ec
 36105,NY,Sullivan,untested,76,36105_2026.zip,344,45c2e52a3aa95344ae52f5ed008f386263c8dcb2b57ad23de83a6d1079ea10c7
@@ -805,26 +805,26 @@ fips,state,county,status,snow_days,setup_file,setup_mb,setup_sha256
 42089,PA,Monroe,untested,48,42089_2026.zip,220,4955f1848aeb4ce3827d2346a02c48a2f36dc28cfdf8f60a0d8ffec059203ee7
 42091,PA,Montgomery,too little snow,22,,,
 42093,PA,Montour,untested,44,42093_2026.zip,69,769ffb7472c823412c9a961a4bbffeb98304def74312042d89192c44cdcb1df2
-42095,PA,Northampton,untested,38,,,
-42097,PA,Northumberland,untested,41,,,
-42099,PA,Perry,untested,31,,,
+42095,PA,Northampton,untested,38,42095_2026.zip,172,f771d7a3f8f28e1ceb7230c7fdebc6649f582d7f826c78dbef20c756d81f2031
+42097,PA,Northumberland,untested,41,42097_2026.zip,219,0cdbb2700541b8e2b84c9873c8f35b5497cbfd5e041475cc0e3cd866baa08415
+42099,PA,Perry,untested,31,42099_2026.zip,266,b247caafcba7bac0503519566e1563bd66b8c70dfac16b90b61b5582e2f39214
 42101,PA,Philadelphia,too little snow,17,,,
-42103,PA,Pike,untested,60,,,
-42105,PA,Potter,untested,78,,,
-42107,PA,Schuylkill,untested,46,,,
-42109,PA,Snyder,untested,37,,,
-42111,PA,Somerset,untested,65,,,
-42113,PA,Sullivan,untested,62,,,
-42115,PA,Susquehanna,untested,80,,,
-42117,PA,Tioga,untested,65,,,
-42119,PA,Union,untested,40,,,
-42121,PA,Venango,untested,65,,,
-42123,PA,Warren,untested,82,,,
-42125,PA,Washington,untested,35,,,
-42127,PA,Wayne,untested,69,,,
-42129,PA,Westmoreland,untested,48,,,
-42131,PA,Wyoming,untested,63,,,
-42133,PA,York,untested,25,,,
+42103,PA,Pike,untested,60,42103_2026.zip,222,5fd2f284987406f5c577e9d3110f6b75d274c361b8380e93957ba103dd996d63
+42105,PA,Potter,untested,78,42105_2026.zip,404,02f1c5922f21d4f8095b08d8459fdb61b31be5a5cd99fdcc3d13fb00c226443d
+42107,PA,Schuylkill,untested,46,42107_2026.zip,295,dd019bef60a6402b88d80ea75777c2fe9b82ec95336a554da0d1df2c943c9732
+42109,PA,Snyder,untested,37,42109_2026.zip,127,60e400fd6b2119b31c39b800e18410f7fe9b47ff1e31326932b25e8075138dc0
+42111,PA,Somerset,untested,65,42111_2026.zip,349,d25ef37c03805e44c16e211d37123883d253bd0b9d8d6440afe9de18247cbb29
+42113,PA,Sullivan,untested,62,42113_2026.zip,162,d5d565306875e943f03142b98834f803739deba0ce09371bcfb66b43f23dc438
+42115,PA,Susquehanna,untested,80,42115_2026.zip,226,c2164fa94daeeb2bf9ac48666888361e4a34155dc157989528ce3ac1bd1dc183
+42117,PA,Tioga,untested,65,42117_2026.zip,354,3e789fe2920301df5790c27139b45440f7ad680e59ebe26d3c9e5fd6b0fdf797
+42119,PA,Union,untested,40,42119_2026.zip,147,ab41dc5f69d8ed053161d6d8ecba8b84c37300acad8a618542dca96eed5c8a2b
+42121,PA,Venango,untested,65,42121_2026.zip,219,b79c12eb87d008d7575e8db0d0db744ec93777512bd39be7c989f6dc71b35133
+42123,PA,Warren,untested,82,42123_2026.zip,232,0f3dec61e6731b2472db57e5bca9768782da90bf8430576d1998079f4750fc43
+42125,PA,Washington,untested,35,42125_2026.zip,296,6198785c95f02a71a0221d8bd039881e12570980d31ad60c9b6c9e8a3bbfe503
+42127,PA,Wayne,untested,69,42127_2026.zip,261,bb07b1fe94e5d64f3d854c6492ba5182594a3b0dda62060efcefe42773bbf7aa
+42129,PA,Westmoreland,untested,48,42129_2026.zip,384,deedfd9012b3d5a7e0e0ccceee2aeecdf171b88bd39f7bc7ad0a1d0918e2a9c2
+42131,PA,Wyoming,untested,63,42131_2026.zip,137,4ccc699c907f9f6d9eab2e1c803f8c540ea8535e4f2c7e04386bcce064b26b08
+42133,PA,York,untested,25,42133_2026.zip,339,80db532444b3d67efa44050f883c6af419497d2575d16feefde305911249f5df
 46003,SD,Aurora,untested,61,46003_2026.zip,176,5353f4dd003a45eec21fd725ad1268b7fe5799cb3cf787e5634e0801d2d02f5d
 46005,SD,Beadle,untested,74,46005_2026.zip,309,868379a5423af43751e51c715a5d7f5561f942f909f96289fed8573699195bc3
 46007,SD,Bennett,untested,53,46007_2026.zip,369,3cddcf819e7cf476d683cba2024c17fb9c4c833183e8ca60328e688ac000b0b5
